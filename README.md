@@ -1,72 +1,116 @@
-# A statically generated blog example using Next.js, Markdown, and TypeScript
+# Craftskillz Blog
 
-This is the existing [blog-starter](https://github.com/vercel/next.js/tree/canary/examples/blog-starter) plus TypeScript.
+[Lire en français](./README.fr.md)
 
-This example showcases Next.js's [Static Generation](https://nextjs.org/docs/app/building-your-application/routing/layouts-and-templates) feature using Markdown files as the data source.
+> Personal blog for Craftskillz, built with Next.js, Markdown, TypeScript and Tailwind CSS.
 
-The blog posts are stored in `/_posts` as Markdown files with front matter support. Adding a new Markdown file in there will create a new blog post.
+The site is published at [www.craftskillz.com](https://www.craftskillz.com). Blog posts live as Markdown files in the repository, are rendered by Next.js during the build, and are deployed automatically by Netlify when changes are pushed to `main`.
 
-To create the blog posts we use [`remark`](https://github.com/remarkjs/remark) and [`remark-html`](https://github.com/remarkjs/remark-html) to convert the Markdown files into an HTML string, and then send it down as a prop to the page. The metadata of every post is handled by [`gray-matter`](https://github.com/jonschlinkert/gray-matter) and also sent in props to the page.
+## Stack
 
-## Demo
+| Area | Tool |
+| --- | --- |
+| Framework | Next.js |
+| UI | React, Tailwind CSS |
+| Content | Markdown files with front matter |
+| Markdown pipeline | `gray-matter`, `remark`, `remark-gfm`, `remark-html` |
+| Hosting and deployment | Netlify |
+| DNS | AWS Route 53 |
 
-[https://next-blog-starter.vercel.app/](https://next-blog-starter.vercel.app/)
+## Hosting and DNS
 
-## Deploy your own
+This project is not currently deployed through Cloudflare.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/next.js/tree/canary/examples/blog-starter&project-name=blog-starter&repository-name=blog-starter)
+The production flow is:
 
-### Related examples
-
-- [AgilityCMS](/examples/cms-agilitycms)
-- [Builder.io](/examples/cms-builder-io)
-- [ButterCMS](/examples/cms-buttercms)
-- [Contentful](/examples/cms-contentful)
-- [Cosmic](/examples/cms-cosmic)
-- [DatoCMS](/examples/cms-datocms)
-- [DotCMS](/examples/cms-dotcms)
-- [Drupal](/examples/cms-drupal)
-- [Enterspeed](/examples/cms-enterspeed)
-- [Ghost](/examples/cms-ghost)
-- [GraphCMS](/examples/cms-graphcms)
-- [Kontent.ai](/examples/cms-kontent-ai)
-- [MakeSwift](/examples/cms-makeswift)
-- [Payload](/examples/cms-payload)
-- [Plasmic](/examples/cms-plasmic)
-- [Prepr](/examples/cms-prepr)
-- [Prismic](/examples/cms-prismic)
-- [Sanity](/examples/cms-sanity)
-- [Sitecore XM Cloud](/examples/cms-sitecore-xmcloud)
-- [Sitefinity](/examples/cms-sitefinity)
-- [Storyblok](/examples/cms-storyblok)
-- [TakeShape](/examples/cms-takeshape)
-- [Tina](/examples/cms-tina)
-- [Umbraco](/examples/cms-umbraco)
-- [Umbraco heartcore](/examples/cms-umbraco-heartcore)
-- [Webiny](/examples/cms-webiny)
-- [WordPress](/examples/cms-wordpress)
-- [Blog Starter](/examples/blog-starter)
-
-## How to use
-
-Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) with [npm](https://docs.npmjs.com/cli/init), [Yarn](https://yarnpkg.com/lang/en/docs/cli/create/), or [pnpm](https://pnpm.io) to bootstrap the example:
-
-```bash
-npx create-next-app --example blog-starter blog-starter-app
+```mermaid
+flowchart LR
+    dev["Local changes"] --> push["git push origin main"]
+    push --> github["GitHub repository<br/>craftskillz/blog"]
+    github --> netlify["Netlify<br/>build and hosting"]
+    route53["AWS Route 53<br/>DNS records"] --> domain["www.craftskillz.com"]
+    netlify --> domain
+    domain --> visitor["Visitor browser"]
 ```
 
-```bash
-yarn create next-app --example blog-starter blog-starter-app
-```
+AWS Route 53 manages the domain DNS records. Netlify builds, hosts and serves the Next.js site. The `www.craftskillz.com` record points to Netlify, while the apex domain redirects to `https://www.craftskillz.com/`.
+
+There is no `netlify.toml` in this repository, so the Netlify build settings are likely configured in the Netlify dashboard.
+
+## Local Development
+
+Install dependencies:
 
 ```bash
-pnpm create next-app --example blog-starter blog-starter-app
+npm install
 ```
 
-Your blog should be up and running on [http://localhost:3000](http://localhost:3000)! If it doesn't work, post on [GitHub discussions](https://github.com/vercel/next.js/discussions).
+Run the development server:
 
-Deploy it to the cloud with [Vercel](https://vercel.com/new?utm_source=github&utm_medium=readme&utm_campaign=next-example) ([Documentation](https://nextjs.org/docs/deployment)).
+```bash
+npm run dev
+```
 
-# Notes
+Open [http://localhost:3000](http://localhost:3000).
 
-`blog-starter` uses [Tailwind CSS](https://tailwindcss.com) [(v3.0)](https://tailwindcss.com/blog/tailwindcss-v3).
+## Build
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Start the production server locally:
+
+```bash
+npm run start
+```
+
+## Publishing
+
+To publish a change:
+
+```bash
+npm run build
+git status
+git add .
+git commit -m "Update blog"
+git push origin main
+```
+
+Netlify should then detect the push to `main`, run the configured build, and deploy the updated site.
+
+## Content
+
+Posts are stored in [`_posts`](./_posts). Each Markdown file represents one blog post and includes front matter for metadata such as title, excerpt, cover image, author and date.
+
+Static assets live in [`public`](./public), including post images, author images, Open Graph images and favicons.
+
+## Project Structure
+
+```text
+.
+├── _posts/                 # Markdown blog posts
+├── public/                 # Static assets served at the site root
+├── src/app/                # Next.js App Router pages and components
+├── src/interfaces/         # TypeScript content types
+├── src/lib/                # Markdown and post loading helpers
+├── package.json            # npm scripts and dependencies
+└── README.fr.md            # French README
+```
+
+## Useful Commands
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Build the production site |
+| `npm run start` | Start the built site locally |
+
+## Notes
+
+- The default branch is `main`.
+- The Git remote is `git@github.com:craftskillz/blog.git`.
+- The domain is managed by AWS Route 53.
+- The site is hosted and deployed by Netlify.
