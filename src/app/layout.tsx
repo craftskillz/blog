@@ -5,13 +5,15 @@ import { Inter } from "next/font/google";
 import cn from "classnames";
 import { ThemeSwitcher } from "./_components/theme-switcher";
 
-import "./globals.css"
+import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: `Next.js Blog Example with ${CMS_NAME}`,
-  description: `A statically generated blog example using Next.js and ${CMS_NAME}.`,
+  metadataBase: new URL("https://www.craftskillz.com"),
+  title: `${CMS_NAME}`,
+  description:
+    "Essays, experiments and practical insights on AI, software craftsmanship and modern developer tooling.",
   openGraph: {
     images: [HOME_OG_IMAGE_URL],
   },
