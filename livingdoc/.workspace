@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "updatedAt": "2026-08-04T15:07:54.706Z",
+  "entities": [
+    {
+      "id": "root",
+      "label": "Living AI Documentation",
+      "kind": "system",
+      "parentId": null,
+      "x": 0,
+      "y": 0,
+      "angle": 0,
+      "config": {
+        "endpoint": "",
+        "token": "",
+        "model": "",
+        "providerType": "chat",
+        "toolMode": "tools",
+        "timeout": 180,
+        "systemPrompt": "",
+        "requiresUserInput": false,
+        "userInputDescription": "",
+        "expectedOutputMarker": "",
+        "description": "Owns the documentation workspace, MCP access, providers, and agent topology.",
+        "workspaceFolder": ""
+      }
+    },
+    {
+      "id": "mcp",
+      "label": "MCP",
+      "kind": "mcp",
+      "parentId": "root",
+      "x": 1.567547902908612e-14,
+      "y": -256,
+      "angle": -1.5707963267948966,
+      "config": {
+        "endpoint": "http://localhost:4321/mcp",
+        "token": "",
+        "model": "",
+        "providerType": "chat",
+        "toolMode": "tools",
+        "timeout": 180,
+        "systemPrompt": "",
+        "requiresUserInput": false,
+        "userInputDescription": "",
+        "expectedOutputMarker": "",
+        "description": "Exposes the local Living Documentation MCP consultation panel to agents.",
+        "workspaceFolder": ""
+      }
+    },
+    {
+      "id": "provider-mseslhxm",
+      "label": "LLM Provider 1",
+      "kind": "llm",
+      "parentId": "root",
+      "x": 1.567547902908612e-14,
+      "y": 256,
+      "angle": 1.5707963267948966,
+      "config": {
+        "endpoint": "http://localhost:11434",
+        "token": "",
+        "model": "",
+        "providerType": "chat",
+        "toolMode": "tools",
+        "timeout": 180,
+        "systemPrompt": "",
+        "requiresUserInput": false,
+        "userInputDescription": "",
+        "expectedOutputMarker": "",
+        "description": "Routes model calls and hosts the agents assigned to this provider.",
+        "workspaceFolder": ""
+      }
+    }
+  ],
+  "camera": {
+    "x": 356,
+    "y": 492.42298567374695,
+    "zoom": 1
+  }
+}
