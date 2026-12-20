@@ -1,0 +1,69 @@
+<svg width="100%" viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M1 1L9 5L1 9z" fill="#5F5E59"/>
+  </marker>
+</defs>
+
+<rect x="0" y="0" width="680" height="420" fill="#FFFFFF"/>
+
+<text x="340" y="30" text-anchor="middle" font-size="15" font-weight="600" fill="#141413">Un neurone : le dessin habituel, et ce qu'il calcule vraiment</text>
+
+<!-- Panneau gauche : représentation habituelle -->
+<rect x="20" y="50" width="300" height="290" rx="10" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="170" y="76" text-anchor="middle" font-size="13" font-weight="600" fill="#141413">Comme on le dessine</text>
+
+<line x1="72" y1="140" x2="186" y2="196" stroke="#D9772B" stroke-width="2"/>
+<line x1="72" y1="205" x2="184" y2="205" stroke="#D9772B" stroke-width="2"/>
+<line x1="72" y1="270" x2="186" y2="214" stroke="#D9772B" stroke-width="2"/>
+
+<circle cx="58" cy="140" r="15" fill="#E6EEF8" stroke="#3B6FB6" stroke-width="2"/>
+<text x="58" y="145" text-anchor="middle" font-size="13" font-weight="600" fill="#2D5A99">x₁</text>
+<circle cx="58" cy="205" r="15" fill="#E6EEF8" stroke="#3B6FB6" stroke-width="2"/>
+<text x="58" y="210" text-anchor="middle" font-size="13" font-weight="600" fill="#2D5A99">x₂</text>
+<circle cx="58" cy="270" r="15" fill="#E6EEF8" stroke="#3B6FB6" stroke-width="2"/>
+<text x="58" y="275" text-anchor="middle" font-size="13" font-weight="600" fill="#2D5A99">x₃</text>
+
+<text x="122" y="155" font-size="12" font-weight="600" fill="#B35F1E">w₁</text>
+<text x="122" y="198" font-size="12" font-weight="600" fill="#B35F1E">w₂</text>
+<text x="122" y="262" font-size="12" font-weight="600" fill="#B35F1E">w₃</text>
+
+<circle cx="215" cy="205" r="30" fill="#FFFFFF" stroke="#141413" stroke-width="2"/>
+<text x="215" y="213" text-anchor="middle" font-size="22" fill="#141413">Σ</text>
+
+<line x1="245" y1="205" x2="300" y2="205" stroke="#5F5E59" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="272" y="196" text-anchor="middle" font-size="11" fill="#3D3D3A">sortie</text>
+
+<text x="58" y="312" text-anchor="middle" font-size="11" fill="#5F5E59">entrées</text>
+<text x="128" y="312" text-anchor="middle" font-size="11" fill="#5F5E59">poids</text>
+<text x="215" y="312" text-anchor="middle" font-size="11" fill="#5F5E59">le neurone</text>
+
+<!-- Panneau droit : le calcul -->
+<rect x="340" y="50" width="320" height="290" rx="10" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="500" y="76" text-anchor="middle" font-size="13" font-weight="600" fill="#141413">Ce qu'il calcule</text>
+
+<text x="356" y="112" font-size="12" fill="#3D3D3A">vecteur du mot</text>
+<text x="478" y="112" font-size="13" font-weight="600" fill="#2D5A99">[ 0,5 ; −1 ; 2 ]</text>
+
+<text x="356" y="140" font-size="12" fill="#3D3D3A">poids du neurone</text>
+<text x="478" y="140" font-size="13" font-weight="600" fill="#B35F1E">[ 2 ; 0,5 ; 1 ]</text>
+
+<line x1="356" y1="158" x2="644" y2="158" stroke="#D4D2CA"/>
+
+<text x="356" y="186" font-size="12" font-weight="600" fill="#141413">1. multiplier</text>
+<text x="478" y="186" font-size="13" fill="#141413">0,5×2 ; −1×0,5 ; 2×1</text>
+
+<text x="356" y="222" font-size="12" font-weight="600" fill="#141413">2. additionner</text>
+<text x="478" y="222" font-size="13" fill="#141413">1 − 0,5 + 2 = 2,5</text>
+
+<text x="356" y="258" font-size="12" font-weight="600" fill="#141413">3. seuil</text>
+<text x="478" y="258" font-size="13" fill="#141413">2,5 est positif : gardé</text>
+
+<rect x="356" y="280" width="288" height="40" rx="8" fill="#FFFFFF" stroke="#D9772B" stroke-width="1.5"/>
+<text x="500" y="305" text-anchor="middle" font-size="13" font-weight="600" fill="#141413">activation du neurone = 2,5</text>
+
+<!-- Bandeau : la couche entière -->
+<rect x="20" y="356" width="640" height="48" rx="10" fill="#EEF3FA" stroke="#C9D8EE"/>
+<text x="340" y="376" text-anchor="middle" font-size="12" fill="#141413">Les étapes 1 et 2 forment un produit scalaire entre deux vecteurs.</text>
+<text x="340" y="394" text-anchor="middle" font-size="12" fill="#141413">Pour toute une couche, les poids de ses neurones forment une matrice : un seul calcul matrice × vecteur.</text>
+</svg>

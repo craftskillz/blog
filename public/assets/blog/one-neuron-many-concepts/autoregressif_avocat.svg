@@ -1,0 +1,172 @@
+<svg width="100%" viewBox="0 0 680 638" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs>
+<marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#D9772B"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#8A8880"/></marker>
+</defs>
+<rect x="0" y="0" width="680" height="638" fill="#FFFFFF"/>
+<text x="340" y="30" text-anchor="middle" font-size="15" font-weight="600" fill="#141413">Un mot après l'autre : le modèle est autorégressif</text>
+<text x="340" y="50" text-anchor="middle" font-size="12" fill="#3D3D3A">À chaque passage, la phrase traverse toutes les couches et en ressort avec un mot de plus</text>
+<text x="125" y="86" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">le prompt</text>
+<text x="350" y="86" text-anchor="middle" font-size="11" font-weight="600" fill="#5F5E59">les couches du modèle</text>
+<text x="516" y="86" text-anchor="middle" font-size="11" font-weight="600" fill="#B35F1E">mot suivant</text>
+<text x="566" y="86" font-size="11" font-weight="600" fill="#5F5E59">probabilités</text>
+<rect x="20" y="113" width="210" height="34" rx="8" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="32" y="135" font-size="12" fill="#141413"><tspan>L'avocat est</tspan></text>
+<circle cx="270" cy="100" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="120" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="140" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="160" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="100" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="120" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="140" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="160" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="100" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="120" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="140" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="160" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="100" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="120" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="140" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="160" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="100" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="120" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="140" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="160" r="5" fill="#E8E6DF"/>
+<polyline points="232,130 270,120 310,100 350,140 390,120 430,120 474,130" fill="none" stroke="#D9772B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#o)"/>
+<circle cx="270" cy="120" r="6" fill="#D9772B"/>
+<circle cx="310" cy="100" r="6" fill="#D9772B"/>
+<circle cx="350" cy="140" r="6" fill="#D9772B"/>
+<circle cx="390" cy="120" r="6" fill="#D9772B"/>
+<circle cx="430" cy="120" r="6" fill="#D9772B"/>
+<rect x="478" y="113" width="76" height="34" rx="8" fill="#FBF1E8" stroke="#D9772B" stroke-width="1.5"/>
+<text x="516" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#B35F1E">appelé</text>
+<text x="566" y="118" font-size="10.5" font-weight="700" fill="#B35F1E">appelé</text>
+<rect x="628" y="110" width="30" height="8" rx="2" fill="#D9772B"/>
+<text x="566" y="134" font-size="10.5" font-weight="400" fill="#3D3D3A">mûr</text>
+<rect x="628" y="126" width="22" height="8" rx="2" fill="#C9C7BF"/>
+<text x="566" y="150" font-size="10.5" font-weight="400" fill="#3D3D3A">vert</text>
+<rect x="628" y="142" width="16" height="8" rx="2" fill="#C9C7BF"/>
+<path d="M516 147 V176 H125 V223" fill="none" stroke="#8A8880" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#g)"/>
+<text x="330" y="190" text-anchor="middle" font-size="10.5" fill="#5F5E59">le mot est ajouté au prompt, et on recommence</text>
+<rect x="20" y="225" width="210" height="34" rx="8" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="32" y="247" font-size="12" fill="#141413"><tspan>L'avocat est</tspan><tspan font-weight="700" fill="#B35F1E"> appelé</tspan></text>
+<circle cx="270" cy="212" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="232" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="252" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="272" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="212" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="232" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="252" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="272" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="212" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="232" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="252" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="272" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="212" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="232" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="252" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="272" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="212" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="232" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="252" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="272" r="5" fill="#E8E6DF"/>
+<polyline points="232,242 270,252 310,272 350,232 390,212 430,252 474,242" fill="none" stroke="#D9772B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#o)"/>
+<circle cx="270" cy="252" r="6" fill="#D9772B"/>
+<circle cx="310" cy="272" r="6" fill="#D9772B"/>
+<circle cx="350" cy="232" r="6" fill="#D9772B"/>
+<circle cx="390" cy="212" r="6" fill="#D9772B"/>
+<circle cx="430" cy="252" r="6" fill="#D9772B"/>
+<rect x="478" y="225" width="76" height="34" rx="8" fill="#FBF1E8" stroke="#D9772B" stroke-width="1.5"/>
+<text x="516" y="247" text-anchor="middle" font-size="13" font-weight="700" fill="#B35F1E">à</text>
+<text x="566" y="230" font-size="10.5" font-weight="700" fill="#B35F1E">à</text>
+<rect x="628" y="222" width="36" height="8" rx="2" fill="#D9772B"/>
+<text x="566" y="246" font-size="10.5" font-weight="400" fill="#3D3D3A">avocado</text>
+<rect x="628" y="238" width="10" height="8" rx="2" fill="#C9C7BF"/>
+<text x="566" y="262" font-size="10.5" font-weight="400" fill="#3D3D3A">par</text>
+<rect x="628" y="254" width="8" height="8" rx="2" fill="#C9C7BF"/>
+<path d="M516 259 V288 H125 V335" fill="none" stroke="#8A8880" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#g)"/>
+<text x="330" y="302" text-anchor="middle" font-size="10.5" fill="#5F5E59">le mot est ajouté au prompt, et on recommence</text>
+<rect x="20" y="337" width="210" height="34" rx="8" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="32" y="359" font-size="12" fill="#141413"><tspan>L'avocat est</tspan><tspan font-weight="700" fill="#B35F1E"> appelé à</tspan></text>
+<circle cx="270" cy="324" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="344" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="364" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="384" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="324" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="344" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="364" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="384" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="324" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="344" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="364" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="384" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="324" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="344" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="364" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="384" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="324" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="344" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="364" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="384" r="5" fill="#E8E6DF"/>
+<polyline points="232,354 270,324 310,344 350,384 390,364 430,344 474,354" fill="none" stroke="#D9772B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#o)"/>
+<circle cx="270" cy="324" r="6" fill="#D9772B"/>
+<circle cx="310" cy="344" r="6" fill="#D9772B"/>
+<circle cx="350" cy="384" r="6" fill="#D9772B"/>
+<circle cx="390" cy="364" r="6" fill="#D9772B"/>
+<circle cx="430" cy="344" r="6" fill="#D9772B"/>
+<rect x="478" y="337" width="76" height="34" rx="8" fill="#FBF1E8" stroke="#D9772B" stroke-width="1.5"/>
+<text x="516" y="359" text-anchor="middle" font-size="13" font-weight="700" fill="#B35F1E">la</text>
+<text x="566" y="342" font-size="10.5" font-weight="700" fill="#B35F1E">la</text>
+<rect x="628" y="334" width="34" height="8" rx="2" fill="#D9772B"/>
+<text x="566" y="358" font-size="10.5" font-weight="400" fill="#3D3D3A">témoigner</text>
+<rect x="628" y="350" width="16" height="8" rx="2" fill="#C9C7BF"/>
+<text x="566" y="374" font-size="10.5" font-weight="400" fill="#3D3D3A">être</text>
+<rect x="628" y="366" width="4" height="8" rx="2" fill="#C9C7BF"/>
+<path d="M516 371 V400 H125 V447" fill="none" stroke="#8A8880" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#g)"/>
+<text x="330" y="414" text-anchor="middle" font-size="10.5" fill="#5F5E59">le mot est ajouté au prompt, et on recommence</text>
+<rect x="20" y="449" width="210" height="34" rx="8" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="32" y="471" font-size="12" fill="#141413"><tspan>L'avocat est</tspan><tspan font-weight="700" fill="#B35F1E"> appelé à la</tspan></text>
+<circle cx="270" cy="436" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="456" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="476" r="5" fill="#E8E6DF"/>
+<circle cx="270" cy="496" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="436" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="456" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="476" r="5" fill="#E8E6DF"/>
+<circle cx="310" cy="496" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="436" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="456" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="476" r="5" fill="#E8E6DF"/>
+<circle cx="350" cy="496" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="436" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="456" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="476" r="5" fill="#E8E6DF"/>
+<circle cx="390" cy="496" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="436" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="456" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="476" r="5" fill="#E8E6DF"/>
+<circle cx="430" cy="496" r="5" fill="#E8E6DF"/>
+<polyline points="232,466 270,496 310,476 350,436 390,456 430,476 474,466" fill="none" stroke="#D9772B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#o)"/>
+<circle cx="270" cy="496" r="6" fill="#D9772B"/>
+<circle cx="310" cy="476" r="6" fill="#D9772B"/>
+<circle cx="350" cy="436" r="6" fill="#D9772B"/>
+<circle cx="390" cy="456" r="6" fill="#D9772B"/>
+<circle cx="430" cy="476" r="6" fill="#D9772B"/>
+<rect x="478" y="449" width="76" height="34" rx="8" fill="#FBF1E8" stroke="#D9772B" stroke-width="1.5"/>
+<text x="516" y="471" text-anchor="middle" font-size="13" font-weight="700" fill="#B35F1E">barre</text>
+<text x="566" y="454" font-size="10.5" font-weight="700" fill="#B35F1E">barre</text>
+<rect x="628" y="446" width="42" height="8" rx="2" fill="#D9772B"/>
+<text x="566" y="470" font-size="10.5" font-weight="400" fill="#3D3D3A">rescousse</text>
+<rect x="628" y="462" width="6" height="8" rx="2" fill="#C9C7BF"/>
+<text x="566" y="486" font-size="10.5" font-weight="400" fill="#3D3D3A">guacamole</text>
+<rect x="628" y="478" width="1" height="8" rx="2" fill="#C9C7BF"/>
+<path d="M516 483 V524" fill="none" stroke="#8A8880" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#g)"/>
+<rect x="316" y="528" width="352" height="36" rx="8" fill="#FFFFFF" stroke="#3B6FB6" stroke-width="2"/>
+<text x="492" y="551" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">L'avocat est appelé à la barre.</text>
+<text x="20" y="532" font-size="11" fill="#141413">Au début, « avocat » reste ambigu :</text>
+<text x="20" y="547" font-size="11" fill="#141413">« mûr » ou « vert » sont encore possibles.</text>
+<text x="20" y="562" font-size="11" fill="#141413">Mot après mot, le contexte tranche :</text>
+<text x="20" y="577" font-size="11" fill="#141413">c'est un avocat de prétoire, pas un fruit.</text>
+<text x="340" y="610" text-anchor="middle" font-size="10.5" fill="#5F5E59">Chemin en orange : les neurones les plus activés. Simplification : à chaque passage, tous les neurones calculent.</text>
+<text x="340" y="626" text-anchor="middle" font-size="10.5" fill="#5F5E59">Probabilités illustratives.</text>
+</svg>

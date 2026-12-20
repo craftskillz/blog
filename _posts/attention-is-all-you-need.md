@@ -2,12 +2,12 @@
 title: "Attention is all you need"
 excerpt: "Quand on parle d'IA, et de LLM en particulier, on entend souvent la même explication : ce ne serait pas vraiment de l'intelligence, juste une machine très douée pour calculer des probabilités sur des mots. Et il faut reconnaître que cette explication a le mérite d'être rassurante.
 Sauf que quand on creuse un peu, les choses sont moins simples."
-coverImage: "/assets/blog/attention-is-all-you-need/attention_cover.jpg"
+coverImage: "/assets/blog/attention-is-all-you-need/cover-v2.jpg"
 date: "2026-03-17T10:35:07.322Z"
 author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:
-  url: "/assets/blog/attention-is-all-you-need/attention_cover.jpg"
+  url: "/assets/blog/attention-is-all-you-need/cover-v2.jpg"
 ---
 
 Quand on parle d'**IA**, et de **LLM** en particulier, on entend souvent la même explication : ce ne serait **pas vraiment** de l'intelligence, juste une machine très douée pour **calculer** des **probabilités** sur des **mots**. Et il faut reconnaître que cette explication a le mérite d'être rassurante.<br/>

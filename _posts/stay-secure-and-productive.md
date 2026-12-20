@@ -1,12 +1,12 @@
 ---
 title: "Restez productifs et en sécurité avec vos propres outils autonomes"
 excerpt: "Vous travaillez hors ligne ou dans une zone sans internet et vos outils habituels ne sont pas disponibles ? Vous pouvez facilement construire votre propre mini-dashboard de productivité, en utilisant l'IA, avec un simple fichier HTML, du JavaScript et du CSS, sans dépendance externe, sans CDN, et sans compromis sur la sécurité."
-coverImage: "/assets/blog/stay-secure-and-productive/cover.jpg"
+coverImage: "/assets/blog/stay-secure-and-productive/cover-v2.jpg"
 date: "2026-01-01T11:42:06.163Z"
 author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:
-  url: "/assets/blog/stay-secure-and-productive/cover.jpg"
+  url: "/assets/blog/stay-secure-and-productive/cover-v2.jpg"
 ---
 
 Il peut vous arriver de travailler **hors ligne** ou dans certains environnements sans accès internet : pas d'accès à certains logiciels classiques de suivi des tâches, pas d'accès aux CDN standards, etc.

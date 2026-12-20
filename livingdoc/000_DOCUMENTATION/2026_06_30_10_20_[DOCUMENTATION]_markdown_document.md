@@ -2,7 +2,7 @@
 **date:** 2026-07-01
 **status:** Draft
 **description:** Short presentation of the Workspace menu for configuring LLM providers and documentation agents.
-**tags:** workspace, agents, llm, mcp, providers, automation, documentation
+**tags:** workspace, agents, llm, providers, automation, documentation
 ---
 
 ### **Workspace** Menu
@@ -13,7 +13,7 @@ These agents can help you write, translate, summarize, improve, or transform you
 
 <!-- image-width: 2/3 -->
 
-![Workspace connecting Living Documentation, LLM providers, agents, MCP, and an image provider](/images/DOCUMENTATION/concept-07-workspace-providers-agents.jpg)
+![Workspace connecting Living Documentation, LLM providers, agents, and an image provider](/images/DOCUMENTATION/concept-07-workspace-providers-agents.jpg)
 
 ### What is the Workspace for?
 
@@ -36,7 +36,6 @@ In the Workspace, each element is represented by a node.
 | **Living Documentation** | The center of the Workspace.        |
 | **LLM provider**         | The model used by agents.           |
 | **Agent**                | A specific documentation task.      |
-| **MCP**                  | Internal tools available to agents. |
 
 An agent is attached to an LLM provider.
 
@@ -74,10 +73,10 @@ A provider can work in two modes.
 
 | Mode                | Usage                                         |
 | ------------------- | --------------------------------------------- |
-| **Allow MCP tools** | The agent can use Living Documentation tools. |
+| **Tools**           | The agent can use Living Documentation tools. |
 | **Chat only**       | The agent replies without calling any tool.   |
 
-If your agent must read or modify a document, it generally needs **Allow MCP tools** mode.
+If your agent must read or modify a document, it generally needs **Tools** mode.
 
 If the model refuses tools, use **Chat only** and ask it only for a text response.
 

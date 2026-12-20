@@ -2,7 +2,7 @@
 **date:** 2026-06-30
 **status:** Draft
 **description:** Entry point for the Living Documentation user documentation.
-**tags:** welcome, user-documentation, living-documentation, markdown, git, agents, workspace, mcp
+**tags:** welcome, user-documentation, living-documentation, markdown, git, agents, workspace
 ---
 
 ### Welcome to **Living Documentation**!
@@ -36,7 +36,7 @@ Your documentation is based on files stored in your local workspace:
 
 - documents are Markdown files that can be read by you or by your LLMs
 - versioning uses Git to record changes continuously and make all documents recoverable
-- the tool can be used on its own, then extended with its MCP tools and internal agents
+- the tool can be used on its own, then extended with its internal agents
 
 ### Let's start the tour!
 

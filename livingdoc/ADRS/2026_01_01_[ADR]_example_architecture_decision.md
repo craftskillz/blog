@@ -1,8 +1,8 @@
 ---
-**date:** 2026-01-01
-**status:** Example
-**description:** Example ADR template showing how to record a project decision with enough context, consequences, and tags for an AI assistant to discover and reuse it later.
-**tags:** adr, template, architecture-decision, ai-context, documentation
+date: 2026-01-01
+status: Example
+description: Example ADR template showing how to record a project decision with enough context, consequences, and tags for an AI assistant to discover and reuse it later.
+tags: adr, template, architecture-decision, ai-context, documentation
 ---
 
 # Example Architecture Decision

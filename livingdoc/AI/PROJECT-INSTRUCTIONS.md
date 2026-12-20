@@ -16,23 +16,6 @@ Before changing the project:
 6. Read every rule in `livingdoc/AI/rules/*.md`.
 7. Read `livingdoc/WORKLOG/current-task.md` if present to resume the state of the current task.
 8. Inspect existing ADRs: list `livingdoc/ADRS/`, read only `description` and `tags` first, then open the full ADR only when relevant.
-9. Check whether the Living Documentation MCP server is available before creating or modifying documentation.
-
-## Living Documentation MCP
-
-The Living Documentation MCP is the preferred channel for reading, creating, and maintaining project documentation. When it is available, the AI must use it instead of editing Markdown files by hand.
-
-Use in particular:
-
-- `list_documents` to discover existing documents;
-- `read_document` to read a document source;
-- `create_document` or `update_document` to create or correct a document;
-- `list_source_files`, `read_source_file`, and `search_source` to connect documentation to code;
-- `add_metadata` to attach a document to the source files that prove it;
-- `refresh_metadata` to recalculate hashes after updates;
-- `get_accuracy` or equivalent tools to detect drift between documentation and code.
-
-If the MCP is not available, the AI may propose documentation changes, but it must explicitly state that metadata and hashes could not be updated.
 
 ## Continuous Documentation
 
@@ -119,8 +102,6 @@ Recommended sections in the body:
 
 ADRs are the log of architecture and design decisions. They should stay short, traceable, and useful for deciding what to change later.
 
-> **Prerequisite — clean working tree before writing the ADR.** When a feature is finished and the AI is about to create the ADR and attach its source files, it must first check the git state of the source repository. If `HEAD` is *dirty* (uncommitted changes), the AI must **stop and invite the user to commit first**, explaining why: `add_metadata` and `refresh_metadata` record, alongside each hash, the `HEAD` commit at compute time. On a dirty tree the hash reflects the working tree but the associated commit is wrong/approximate (flagged `dirty`), which later breaks finding the commit tied to the metadata (the targeted `git diff <commit>..HEAD`). Only proceed with writing the ADR on a dirty tree if the user explicitly asks after being warned.
-
 When a feature changes a durable decision:
 
 1. Search for existing ADRs about the same topic.
@@ -138,23 +119,9 @@ Each ADR should include frontmatter useful for discovery:
 **date:** YYYY-MM-DD
 **status:** To be validated
 **description:** One sentence summarizing the decision and why it matters.
-**tags:** architecture, mcp, metadata
+**tags:** architecture, documentation
 ---
 ```
-
-## Metadata And Reliability Gauge
-
-A Living Documentation document should be linked to the source files that prove what it says. These links are stored as metadata and allow the document reliability score to be calculated.
-
-When the AI creates or updates an ADR or technical document:
-
-1. Identify the source files that are actually involved.
-2. Attach those files to the document with `add_metadata`.
-3. Avoid attaching overly generic files when a more precise file proves the content better.
-4. After correcting the document, call `refresh_metadata` to recalculate hashes.
-5. If a document remains correct after a cosmetic code change, use `refresh_metadata` to re-baseline the hash without rewriting the document unnecessarily.
-
-Metadata is not optional for documents that describe code. If metadata cannot be updated, the AI must say so in its final response and list the files that should be attached.
 
 ## Project Stack And Commands
 
@@ -215,6 +182,6 @@ Before finishing a task, run the smallest useful verification:
 - build command if typed code or build files changed;
 - focused tests if behavior changed;
 - lint or formatting command if the project has one;
-- MCP/documentation verification if ADRs or metadata were created or modified.
+- documentation check if ADRs or technical documents were created or modified.
 
 If a verification cannot be run, explain why.

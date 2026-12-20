@@ -1,0 +1,179 @@
+<svg width="100%" viewBox="0 0 680 380" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M1 1L9 5L1 9z" fill="#5F5E59"/>
+  </marker>
+</defs>
+
+<rect x="0" y="0" width="680" height="380" fill="#FFFFFF"/>
+
+<text x="340" y="30" text-anchor="middle" font-size="15" font-weight="600" fill="#141413">Personne ne programme les concepts : l'entraînement sculpte les poids</text>
+
+<!-- 1. La forme -->
+<rect x="20" y="48" width="640" height="34" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="340" y="70" text-anchor="middle" font-size="12" fill="#141413"><tspan font-weight="600">1. Les ingénieurs ne fixent que la forme :</tspan> nombre de couches, taille des vecteurs, nombre de neurones</text>
+
+<!-- 2. Poids au hasard -->
+<text x="110" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#141413">2. Au départ</text>
+<text x="110" y="138" text-anchor="middle" font-size="11" fill="#3D3D3A">des poids tirés au hasard</text>
+<rect x="46" y="146" width="15" height="15" rx="2" fill="#EAF0F7"/>
+<rect x="62" y="146" width="15" height="15" rx="2" fill="#D6E1F0"/>
+<rect x="78" y="146" width="15" height="15" rx="2" fill="#FCF3EC"/>
+<rect x="94" y="146" width="15" height="15" rx="2" fill="#CDDAEC"/>
+<rect x="110" y="146" width="15" height="15" rx="2" fill="#FEFCFA"/>
+<rect x="126" y="146" width="15" height="15" rx="2" fill="#EFF3F9"/>
+<rect x="142" y="146" width="15" height="15" rx="2" fill="#CBD9EC"/>
+<rect x="158" y="146" width="15" height="15" rx="2" fill="#FFFEFE"/>
+<rect x="46" y="162" width="15" height="15" rx="2" fill="#C9D7EB"/>
+<rect x="62" y="162" width="15" height="15" rx="2" fill="#F7F9FC"/>
+<rect x="78" y="162" width="15" height="15" rx="2" fill="#CDDAEC"/>
+<rect x="94" y="162" width="15" height="15" rx="2" fill="#CFDCED"/>
+<rect x="110" y="162" width="15" height="15" rx="2" fill="#F6F9FC"/>
+<rect x="126" y="162" width="15" height="15" rx="2" fill="#F8E5D6"/>
+<rect x="142" y="162" width="15" height="15" rx="2" fill="#D3DFEF"/>
+<rect x="158" y="162" width="15" height="15" rx="2" fill="#DFE7F3"/>
+<rect x="46" y="178" width="15" height="15" rx="2" fill="#FCF5EF"/>
+<rect x="62" y="178" width="15" height="15" rx="2" fill="#F5DBC7"/>
+<rect x="78" y="178" width="15" height="15" rx="2" fill="#FDF9F5"/>
+<rect x="94" y="178" width="15" height="15" rx="2" fill="#F3F6FB"/>
+<rect x="110" y="178" width="15" height="15" rx="2" fill="#F4D8C3"/>
+<rect x="126" y="178" width="15" height="15" rx="2" fill="#CAD8EB"/>
+<rect x="142" y="178" width="15" height="15" rx="2" fill="#F7E2D2"/>
+<rect x="158" y="178" width="15" height="15" rx="2" fill="#E6EDF6"/>
+<rect x="46" y="194" width="15" height="15" rx="2" fill="#D6E1F0"/>
+<rect x="62" y="194" width="15" height="15" rx="2" fill="#D2DEEE"/>
+<rect x="78" y="194" width="15" height="15" rx="2" fill="#E9EFF7"/>
+<rect x="94" y="194" width="15" height="15" rx="2" fill="#F8E5D7"/>
+<rect x="110" y="194" width="15" height="15" rx="2" fill="#DAE4F1"/>
+<rect x="126" y="194" width="15" height="15" rx="2" fill="#FDF8F5"/>
+<rect x="142" y="194" width="15" height="15" rx="2" fill="#FCF4ED"/>
+<rect x="158" y="194" width="15" height="15" rx="2" fill="#F0F4F9"/>
+<rect x="46" y="210" width="15" height="15" rx="2" fill="#FEFBF9"/>
+<rect x="62" y="210" width="15" height="15" rx="2" fill="#CCDAEC"/>
+<rect x="78" y="210" width="15" height="15" rx="2" fill="#CCD9EC"/>
+<rect x="94" y="210" width="15" height="15" rx="2" fill="#DDE6F2"/>
+<rect x="110" y="210" width="15" height="15" rx="2" fill="#FBF0E8"/>
+<rect x="126" y="210" width="15" height="15" rx="2" fill="#F7F9FC"/>
+<rect x="142" y="210" width="15" height="15" rx="2" fill="#E9EFF7"/>
+<rect x="158" y="210" width="15" height="15" rx="2" fill="#FDF8F4"/>
+<rect x="46" y="226" width="15" height="15" rx="2" fill="#FAFBFD"/>
+<rect x="62" y="226" width="15" height="15" rx="2" fill="#E8EEF6"/>
+<rect x="78" y="226" width="15" height="15" rx="2" fill="#F8E7DA"/>
+<rect x="94" y="226" width="15" height="15" rx="2" fill="#FBEFE6"/>
+<rect x="110" y="226" width="15" height="15" rx="2" fill="#E1E9F4"/>
+<rect x="126" y="226" width="15" height="15" rx="2" fill="#FDF9F6"/>
+<rect x="142" y="226" width="15" height="15" rx="2" fill="#FEFDFC"/>
+<rect x="158" y="226" width="15" height="15" rx="2" fill="#F7E1D0"/>
+<rect x="46" y="242" width="15" height="15" rx="2" fill="#FAECE2"/>
+<rect x="62" y="242" width="15" height="15" rx="2" fill="#E6EDF6"/>
+<rect x="78" y="242" width="15" height="15" rx="2" fill="#F4D8C2"/>
+<rect x="94" y="242" width="15" height="15" rx="2" fill="#D2DEEE"/>
+<rect x="110" y="242" width="15" height="15" rx="2" fill="#F5F8FB"/>
+<rect x="126" y="242" width="15" height="15" rx="2" fill="#F9EADF"/>
+<rect x="142" y="242" width="15" height="15" rx="2" fill="#D6E1F0"/>
+<rect x="158" y="242" width="15" height="15" rx="2" fill="#FEFEFF"/>
+<rect x="46" y="258" width="15" height="15" rx="2" fill="#C9D8EB"/>
+<rect x="62" y="258" width="15" height="15" rx="2" fill="#FBF1EA"/>
+<rect x="78" y="258" width="15" height="15" rx="2" fill="#F9EADE"/>
+<rect x="94" y="258" width="15" height="15" rx="2" fill="#FDF9F6"/>
+<rect x="110" y="258" width="15" height="15" rx="2" fill="#F7E1D0"/>
+<rect x="126" y="258" width="15" height="15" rx="2" fill="#E9EFF7"/>
+<rect x="142" y="258" width="15" height="15" rx="2" fill="#FBEFE6"/>
+<rect x="158" y="258" width="15" height="15" rx="2" fill="#FDF7F3"/>
+<text x="110" y="300" text-anchor="middle" font-size="11" fill="#5F5E59">aucun neurone</text>
+<text x="110" y="314" text-anchor="middle" font-size="11" fill="#5F5E59">ne « sait » rien</text>
+
+<line x1="186" y1="210" x2="232" y2="210" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<!-- 3. La boucle d'entraînement -->
+<text x="340" y="112" text-anchor="middle" font-size="12" font-weight="600" fill="#141413">3. L'entraînement</text>
+<rect x="245" y="124" width="190" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="340" y="143" text-anchor="middle" font-size="11" fill="#141413">lire un texte : « Le chat … »</text>
+<line x1="340" y1="154" x2="340" y2="164" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="245" y="166" width="190" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="340" y="185" text-anchor="middle" font-size="11" fill="#141413">prédire la suite : « mange » ?</text>
+<line x1="340" y1="196" x2="340" y2="206" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="245" y="208" width="190" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="340" y="227" text-anchor="middle" font-size="11" fill="#141413">comparer au vrai mot : « dort »</text>
+<line x1="340" y1="238" x2="340" y2="248" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="245" y="250" width="190" height="30" rx="6" fill="#FBF1E8" stroke="#D9772B"/>
+<text x="340" y="269" text-anchor="middle" font-size="11" fill="#141413">ajuster un peu tous les poids</text>
+<text x="340" y="296" text-anchor="middle" font-size="10" fill="#5F5E59">(rétropropagation)</text>
+
+<path d="M435 265 H452 V139 H441" fill="none" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="462" y="202" text-anchor="middle" font-size="11" font-weight="600" fill="#B35F1E" transform="rotate(90 462 202)">× des milliards de fois</text>
+
+<line x1="474" y1="210" x2="498" y2="210" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<!-- 4. Poids sculptés -->
+<text x="570" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#141413">4. À la fin</text>
+<text x="570" y="138" text-anchor="middle" font-size="11" fill="#3D3D3A">des poids ajustés, plus marqués</text>
+<rect x="506" y="146" width="15" height="15" rx="2" fill="#E2975D"/>
+<rect x="522" y="146" width="15" height="15" rx="2" fill="#ECBB95"/>
+<rect x="538" y="146" width="15" height="15" rx="2" fill="#BECFE7"/>
+<rect x="554" y="146" width="15" height="15" rx="2" fill="#E8AB7D"/>
+<rect x="570" y="146" width="15" height="15" rx="2" fill="#CAD8EB"/>
+<rect x="586" y="146" width="15" height="15" rx="2" fill="#F3D6BF"/>
+<rect x="602" y="146" width="15" height="15" rx="2" fill="#8BAAD4"/>
+<rect x="618" y="146" width="15" height="15" rx="2" fill="#E08E50"/>
+<rect x="506" y="162" width="15" height="15" rx="2" fill="#87A7D2"/>
+<rect x="522" y="162" width="15" height="15" rx="2" fill="#CEDBED"/>
+<rect x="538" y="162" width="15" height="15" rx="2" fill="#6790C7"/>
+<rect x="554" y="162" width="15" height="15" rx="2" fill="#7499CB"/>
+<rect x="570" y="162" width="15" height="15" rx="2" fill="#ECBC96"/>
+<rect x="586" y="162" width="15" height="15" rx="2" fill="#94B1D7"/>
+<rect x="602" y="162" width="15" height="15" rx="2" fill="#EBB78E"/>
+<rect x="618" y="162" width="15" height="15" rx="2" fill="#9CB6DA"/>
+<rect x="506" y="178" width="15" height="15" rx="2" fill="#EDBF9B"/>
+<rect x="522" y="178" width="15" height="15" rx="2" fill="#7D9FCF"/>
+<rect x="538" y="178" width="15" height="15" rx="2" fill="#E5A06C"/>
+<rect x="554" y="178" width="15" height="15" rx="2" fill="#F6E0CE"/>
+<rect x="570" y="178" width="15" height="15" rx="2" fill="#A3BCDD"/>
+<rect x="586" y="178" width="15" height="15" rx="2" fill="#EEC19E"/>
+<rect x="602" y="178" width="15" height="15" rx="2" fill="#6B93C8"/>
+<rect x="618" y="178" width="15" height="15" rx="2" fill="#BBCDE6"/>
+<rect x="506" y="194" width="15" height="15" rx="2" fill="#9BB5DA"/>
+<rect x="522" y="194" width="15" height="15" rx="2" fill="#EDBE99"/>
+<rect x="538" y="194" width="15" height="15" rx="2" fill="#7499CB"/>
+<rect x="554" y="194" width="15" height="15" rx="2" fill="#EFC5A4"/>
+<rect x="570" y="194" width="15" height="15" rx="2" fill="#EFC5A5"/>
+<rect x="586" y="194" width="15" height="15" rx="2" fill="#E5A06C"/>
+<rect x="602" y="194" width="15" height="15" rx="2" fill="#C5D4E9"/>
+<rect x="618" y="194" width="15" height="15" rx="2" fill="#D4DFEF"/>
+<rect x="506" y="210" width="15" height="15" rx="2" fill="#E49D66"/>
+<rect x="522" y="210" width="15" height="15" rx="2" fill="#80A2D0"/>
+<rect x="538" y="210" width="15" height="15" rx="2" fill="#9DB7DB"/>
+<rect x="554" y="210" width="15" height="15" rx="2" fill="#5A86C2"/>
+<rect x="570" y="210" width="15" height="15" rx="2" fill="#A1BADC"/>
+<rect x="586" y="210" width="15" height="15" rx="2" fill="#F4D8C2"/>
+<rect x="602" y="210" width="15" height="15" rx="2" fill="#DF8C4C"/>
+<rect x="618" y="210" width="15" height="15" rx="2" fill="#B4C8E3"/>
+<rect x="506" y="226" width="15" height="15" rx="2" fill="#DF8C4B"/>
+<rect x="522" y="226" width="15" height="15" rx="2" fill="#BBCDE6"/>
+<rect x="538" y="226" width="15" height="15" rx="2" fill="#DF8C4B"/>
+<rect x="554" y="226" width="15" height="15" rx="2" fill="#D0DDEE"/>
+<rect x="570" y="226" width="15" height="15" rx="2" fill="#BBCDE6"/>
+<rect x="586" y="226" width="15" height="15" rx="2" fill="#F7E1D1"/>
+<rect x="602" y="226" width="15" height="15" rx="2" fill="#E39A62"/>
+<rect x="618" y="226" width="15" height="15" rx="2" fill="#F5DCC8"/>
+<rect x="506" y="242" width="15" height="15" rx="2" fill="#BBCDE6"/>
+<rect x="522" y="242" width="15" height="15" rx="2" fill="#D3DFEF"/>
+<rect x="538" y="242" width="15" height="15" rx="2" fill="#EEC2A0"/>
+<rect x="554" y="242" width="15" height="15" rx="2" fill="#F4D7C1"/>
+<rect x="570" y="242" width="15" height="15" rx="2" fill="#E39A61"/>
+<rect x="586" y="242" width="15" height="15" rx="2" fill="#6991C7"/>
+<rect x="602" y="242" width="15" height="15" rx="2" fill="#87A7D2"/>
+<rect x="618" y="242" width="15" height="15" rx="2" fill="#E19357"/>
+<rect x="506" y="258" width="15" height="15" rx="2" fill="#7B9ECE"/>
+<rect x="522" y="258" width="15" height="15" rx="2" fill="#799DCD"/>
+<rect x="538" y="258" width="15" height="15" rx="2" fill="#80A1D0"/>
+<rect x="554" y="258" width="15" height="15" rx="2" fill="#E2965B"/>
+<rect x="570" y="258" width="15" height="15" rx="2" fill="#A1BADC"/>
+<rect x="586" y="258" width="15" height="15" rx="2" fill="#C8D6EA"/>
+<rect x="602" y="258" width="15" height="15" rx="2" fill="#F1CDB2"/>
+<rect x="618" y="258" width="15" height="15" rx="2" fill="#F1CCAF"/>
+<text x="570" y="300" text-anchor="middle" font-size="11" fill="#5F5E59">des concepts ont émergé,</text>
+<text x="570" y="314" text-anchor="middle" font-size="11" fill="#5F5E59">sans que personne ne les range</text>
+
+<text x="340" y="356" text-anchor="middle" font-size="11" fill="#5F5E59">Illustration conceptuelle : chaque case représente un poids (bleu négatif, orange positif), pas des valeurs réelles.</text>
+</svg>

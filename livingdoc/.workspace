@@ -21,30 +21,7 @@
         "requiresUserInput": false,
         "userInputDescription": "",
         "expectedOutputMarker": "",
-        "description": "Owns the documentation workspace, MCP access, providers, and agent topology.",
-        "workspaceFolder": ""
-      }
-    },
-    {
-      "id": "mcp",
-      "label": "MCP",
-      "kind": "mcp",
-      "parentId": "root",
-      "x": 1.567547902908612e-14,
-      "y": -256,
-      "angle": -1.5707963267948966,
-      "config": {
-        "endpoint": "http://localhost:4321/mcp",
-        "token": "",
-        "model": "",
-        "providerType": "chat",
-        "toolMode": "tools",
-        "timeout": 180,
-        "systemPrompt": "",
-        "requiresUserInput": false,
-        "userInputDescription": "",
-        "expectedOutputMarker": "",
-        "description": "Exposes the local Living Documentation MCP consultation panel to agents.",
+        "description": "Owns the documentation workspace, providers, and agent topology.",
         "workspaceFolder": ""
       }
     },

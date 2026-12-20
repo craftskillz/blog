@@ -4,12 +4,12 @@ excerpt: "La documentation meurt le jour où elle est écrite. Elle devient obso
 oubliée, difficile à retrouver. Et si au lieu de la reléguer dans un Confluence ou
 un Notion qu'on n'ouvre plus, on la gardait là où elle appartient : à côté du code,
 en Markdown, éditable en un clic ?"
-coverImage: "/assets/blog/living-documentation/living-documentation-cover.jpg"
+coverImage: "/assets/blog/living-documentation/cover-v2.jpg"
 date: "2026-03-22T10:00:00.000Z"
 author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:
-  url: "/assets/blog/living-documentation/living-documentation-cover.jpg"
+  url: "/assets/blog/living-documentation/cover-v2.jpg"
 ---
 
 La documentation, c'est le parent pauvre du développement logiciel.

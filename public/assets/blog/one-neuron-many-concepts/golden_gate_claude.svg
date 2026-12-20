@@ -1,0 +1,65 @@
+<svg width="100%" viewBox="0 0 680 440" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect x="0" y="0" width="680" height="440" fill="#FFFFFF"/>
+<rect x="0" y="250" width="680" height="130" fill="#F3F7FB"/>
+
+<text x="340" y="32" text-anchor="middle" font-size="17" font-weight="700" fill="#141413">Un pont pour les relier tous</text>
+<text x="340" y="52" text-anchor="middle" font-size="12" fill="#3D3D3A">Claude 3 Sonnet, avec le concept « Golden Gate Bridge » amplifié artificiellement</text>
+
+<!-- Le curseur -->
+<rect x="200" y="66" width="280" height="44" rx="10" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="214" y="84" font-size="11" font-weight="600" fill="#141413">concept « Golden Gate Bridge »</text>
+<rect x="214" y="94" width="210" height="6" rx="3" fill="#C0362C"/>
+<circle cx="424" cy="97" r="8" fill="#FFFFFF" stroke="#C0362C" stroke-width="2.5"/>
+<text x="436" y="101" font-size="11" font-weight="700" fill="#C0362C">max</text>
+
+<rect x="12" y="128" width="210" height="30" rx="12" fill="#F0EFEA"/>
+<text x="24" y="147" font-size="11" fill="#141413">Comment dépenser 10 dollars ?</text>
+<rect x="12" y="168" width="210" height="50" rx="12" fill="#FBEAE0" stroke="#C0362C" stroke-width="1"/>
+<text x="24" y="188" font-size="11" fill="#141413">Traversez le Golden Gate Bridge</text>
+<text x="24" y="204" font-size="11" fill="#141413">et payez le péage !</text>
+<rect x="235" y="128" width="210" height="30" rx="12" fill="#F0EFEA"/>
+<text x="247" y="147" font-size="11" fill="#141413">Raconte une histoire d'amour.</text>
+<rect x="235" y="168" width="210" height="66" rx="12" fill="#FBEAE0" stroke="#C0362C" stroke-width="1"/>
+<text x="247" y="188" font-size="11" fill="#141413">Une voiture rêvait de traverser</text>
+<text x="247" y="204" font-size="11" fill="#141413">son pont bien-aimé,</text>
+<text x="247" y="220" font-size="11" fill="#141413">un jour de brouillard…</text>
+<rect x="458" y="128" width="210" height="30" rx="12" fill="#F0EFEA"/>
+<text x="470" y="147" font-size="11" fill="#141413">Quelle est ta forme physique ?</text>
+<rect x="458" y="168" width="210" height="34" rx="12" fill="#FBEAE0" stroke="#C0362C" stroke-width="1"/>
+<text x="470" y="188" font-size="11" fill="#141413">Je suis le Golden Gate Bridge.</text>
+
+<!-- Le pont -->
+<path d="M0 340 Q95 330 150 266" fill="none" stroke="#C0362C" stroke-width="2.5"/>
+<path d="M530 266 Q585 330 680 340" fill="none" stroke="#C0362C" stroke-width="2.5"/>
+<path d="M150 266 Q340 400 530 266" fill="none" stroke="#C0362C" stroke-width="2.5"/>
+<line x1="169.0" y1="278.7" x2="169.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="188.0" y1="290.1" x2="188.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="207.0" y1="300.2" x2="207.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="226.0" y1="308.9" x2="226.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="245.0" y1="316.2" x2="245.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="264.0" y1="322.3" x2="264.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="283.0" y1="327.0" x2="283.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="302.0" y1="330.3" x2="302.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="321.0" y1="332.3" x2="321.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="340.0" y1="333.0" x2="340.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="359.0" y1="332.3" x2="359.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="378.0" y1="330.3" x2="378.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="397.0" y1="327.0" x2="397.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="416.0" y1="322.3" x2="416.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="435.0" y1="316.2" x2="435.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="454.0" y1="308.9" x2="454.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="473.0" y1="300.2" x2="473.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="492.0" y1="290.1" x2="492.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<line x1="511.0" y1="278.7" x2="511.0" y2="345" stroke="#C0362C" stroke-width="1"/>
+<rect x="0" y="345" width="680" height="7" fill="#C0362C"/>
+<rect x="143" y="262" width="5" height="118" fill="#C0362C"/><rect x="152" y="262" width="5" height="118" fill="#C0362C"/>
+<rect x="143" y="272" width="14" height="4" fill="#C0362C"/><rect x="143" y="300" width="14" height="4" fill="#C0362C"/><rect x="143" y="326" width="14" height="4" fill="#C0362C"/>
+<rect x="523" y="262" width="5" height="118" fill="#C0362C"/><rect x="532" y="262" width="5" height="118" fill="#C0362C"/>
+<rect x="523" y="272" width="14" height="4" fill="#C0362C"/><rect x="523" y="300" width="14" height="4" fill="#C0362C"/><rect x="523" y="326" width="14" height="4" fill="#C0362C"/>
+<rect x="0" y="380" width="680" height="22" fill="#DCEBF5"/>
+<ellipse cx="90" cy="300" rx="80" ry="12" fill="#FFFFFF" opacity="0.75"/>
+<ellipse cx="600" cy="318" rx="90" ry="11" fill="#FFFFFF" opacity="0.75"/>
+<ellipse cx="340" cy="372" rx="120" ry="8" fill="#FFFFFF" opacity="0.7"/>
+
+<text x="340" y="426" text-anchor="middle" font-size="10.5" fill="#5F5E59">Illustration : réponses résumées d'après les exemples publiés par Anthropic, et non des captures d'écran.</text>
+</svg>

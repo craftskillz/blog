@@ -1,4 +1,4 @@
-# PROJECT-USEFUL-COMMANDS - Template
+# PROJECT-USEFUL-COMMANDS
 
 This file describes the commands that are actually useful for working on the project. It must help an AI choose the right verification without guessing.
 
@@ -18,60 +18,55 @@ Before adding a command, verify that it really exists in `package.json`, a Makef
 
 ## Package Manager
 
-State the expected package manager and the related rule.
-
 ```text
-npm | pnpm | yarn | bun | other
+npm
 ```
 
-If the project mandates a package manager, create or update a rule in `AI/rules/`.
+The repository contains a `package-lock.json`: use `npm`.
 
 ## Installation
 
 | Command | When to use it | Notes |
 |---|---|---|
-| `npm install` | After clone or dependency changes | Adapt to the real package manager. |
+| `npm install` | After clone or dependency changes | No `.env` file is required. |
 
 ## Local Development
 
 | Command | Effect | Notes |
 |---|---|---|
-| `npm run dev` | Starts the local server | Specify port and prerequisites. |
+| `npm run dev` | Starts the Next.js dev server (Turbopack) on `http://localhost:3000` | Articles are served at `/posts/<slug>`; changes to Markdown files reload live. |
+| `npm start` | Serves the production build | Run `npm run build` first. |
+
+### Previewing a draft
+
+The site never reads `_drafts/`. To see a draft rendered as on the site, copy it temporarily into `_posts/`, start the dev server, then remove the copy:
+
+```bash
+cp _drafts/<slug>.md _posts/
+npm run dev
+# open http://localhost:3000/posts/<slug>
+rm _posts/<slug>.md
+```
+
+Edits made to the copy in `_posts/` must be carried back to `_drafts/<slug>.md` before removing it.
+
+**Never commit or push while the copy is in `_posts/`**: every file in `_posts/` goes live on the next push to `main`.
 
 ## Quality
 
 | Command | Effect | When to run it |
 |---|---|---|
-| `npm run build` | Compiles or bundles the project | After typed code, build config, or copied asset changes. |
-| `npm test` | Runs tests | After behavior changes. |
-| `npm run lint` | Runs lint | If the project has linting. |
-| `npm run format` | Formats code | If the project has formatting. |
+| `npm run build` | Builds the Next.js site | The only proof that the site builds with an article; run before publishing. |
 
-## Focused Tests
+There is no test, lint, or format script in `package.json`.
 
-Document commands that verify a limited scope without running the whole suite.
-
-| Command | Scope |
-|---|---|
-| `npm test -- <pattern>` | Adapt to the real runner. |
-
-## Initial Setup
-
-List required steps after a clone or initialization.
-
-```bash
-# Example to replace
-cp .env.example .env
-npm install
-```
+For articles, the `craftskillz-blog` skill provides `python3 .claude/skills/craftskillz-blog/scripts/check_article.py <article>` (frontmatter, assets, footnotes, callouts, editorial conventions) and `scripts/tags.py` (lists `<# … #>` directives).
 
 ## Dangerous Or Costly Commands
 
-List commands that change the environment, delete data, deploy, or cost money.
-
 | Command | Risk | Rule |
 |---|---|---|
-| `npm run deploy` | Real deployment | Ask for explicit validation before running. |
+| `git push` to `main` | Netlify deploys the site; every file in `_posts/` goes live | Only the author pushes. Never push on the AI's own initiative. |
 
 ## Notes For AI
 
