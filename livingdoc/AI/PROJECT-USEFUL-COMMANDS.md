@@ -62,6 +62,14 @@ There is no test, lint, or format script in `package.json`.
 
 For articles, the `craftskillz-blog` skill provides `python3 .claude/skills/craftskillz-blog/scripts/check_article.py <article>` (frontmatter, assets, footnotes, callouts, editorial conventions) and `scripts/tags.py` (lists `<# … #>` directives).
 
+## Videos (myStudio)
+
+Videos made from articles are built in the author's Remotion studio, outside this repository:
+
+`/Users/ymedaghri/Documents/Repositories/Medaghri-Alaoui-Repositories/06_Video_Animation/myStudio/video-studio-starter`
+
+From the blog, the `craftskillz-blog` skill (`<# generate-video #>`, reference `video.md`) only prepares a video: `Plan.md`, `Script voix.md` and the article's visuals in a new folder of `4 My Videos/`. The studio's own Claude Code session builds and renders it (run its commands inside `engine/studio/`). The studio has 16:9 blocks since 2026-12-20 (`WIDE`, `Split`, `ChapterCard`, `ProgressLine`, `Picture fit="contain"`; test sheet `npx remotion still WideTest …`).
+
 ## Dangerous Or Costly Commands
 
 | Command | Risk | Rule |

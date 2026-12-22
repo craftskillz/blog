@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.craftskillz.com"),
   title: `${CMS_NAME}`,
   description:
-    "Essays, experiments and practical insights on AI, software craftsmanship and modern developer tooling.",
+    "Tenter de simplifier ce qui paraît compliqué : un blog de crafter qui s'intéresse à l'IA, aux LLM, au développement assisté par l'IA et au software craftsmanship.",
   openGraph: {
     images: [HOME_OG_IMAGE_URL],
   },
@@ -45,13 +45,8 @@ export default function RootLayout({
           href="/favicon/favicon-16x16.png"
         />
         <link rel="manifest" href="/favicon/site.webmanifest" />
-        <link
-          rel="mask-icon"
-          href="/favicon/safari-pinned-tab.svg"
-          color="#000000"
-        />
         <link rel="shortcut icon" href="/favicon/favicon.ico" />
-        <meta name="msapplication-TileColor" content="#000000" />
+        <meta name="msapplication-TileColor" content="#ffffff" />
         <meta
           name="msapplication-config"
           content="/favicon/browserconfig.xml"
