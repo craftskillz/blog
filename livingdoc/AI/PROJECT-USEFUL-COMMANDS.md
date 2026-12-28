@@ -39,18 +39,24 @@ The repository contains a `package-lock.json`: use `npm`.
 
 ### Previewing a draft
 
-The site never reads `_drafts/`. To see a draft rendered as on the site, copy it temporarily into `_posts/`, start the dev server, then remove the copy:
+The site never reads `_drafts/`. To see a draft rendered as on the site, link it into `_posts/` and hide the link from git:
 
 ```bash
-cp _drafts/<slug>.md _posts/
+ln -s ../_drafts/<slug>.md _posts/<slug>.md
+echo '/_posts/<slug>.md' >> .git/info/exclude
 npm run dev
 # open http://localhost:3000/posts/<slug>
-rm _posts/<slug>.md
 ```
 
-Edits made to the copy in `_posts/` must be carried back to `_drafts/<slug>.md` before removing it.
+Before publishing, remove the link **and** its line in `.git/info/exclude`, otherwise git silently ignores the published article.
 
-**Never commit or push while the copy is in `_posts/`**: every file in `_posts/` goes live on the next push to `main`.
+### Editing an article in the page
+
+With `npm run dev` only, a double click on a block of an article (paragraph, heading, list, table, callout, footnote, image) opens its Markdown in place. Enter or leaving the field saves, Shift+Enter adds a line, Escape cancels, an empty field removes the block. The file is written directly (`_drafts/` through the link). See `livingdoc/ADRS/2026_12_22_[ADR]_dev_only_inline_editor.md`.
+
+**The author edits drafts this way: read the file again before changing an article.**
+
+**Never commit or push a draft in `_posts/`**: every file in `_posts/` goes live on the next push to `main`.
 
 ## Quality
 

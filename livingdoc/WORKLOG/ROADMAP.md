@@ -1,41 +1,35 @@
 ---
-**date:** 2026-01-01
-**description:** Example ticket roadmap , an ordered backlog used to deliver the product incrementally, with a visible acceptance criterion per ticket. This roadmap is written by the user; it is shipped only as an example.
-**tags:** roadmap, tickets, mvp, planning
+**date:** 2026-12-22
+**status:** Indicative
+**description:** Possible topics for the blog series that explains how LLMs work. The author chooses the topics and their order; this list is only a reminder.
+**tags:** roadmap, blog, series, llm
 ---
 
-# Tickets (example)
+# Series: how LLMs work
 
-> This is an example roadmap shipped by the Living Documentation starter. Replace the tickets below with the project's real backlog. AI agents must rely on this roadmap to decide which ticket to pick up next.
+> **Indicative list, not a queue.** The author decides which article comes next. Agents must not pick a topic from here on their own.
+
+The conventions shared by all the articles are in `livingdoc/AI/rules/llm-series.md`.
+
+Only the starting point is decided: the series begins with the tokenizer.
+
+## Possible topics
+
+- [x] ~~The tokenizer: from text to tokens~~
+- [ ] Embeddings: from tokens to vectors
+- [ ] The neuron: a simple calculation
+- [ ] Training: how the weights are adjusted
+- [ ] Attention: how words exchange context
+- [ ] Choosing the next word: probabilities and temperature
+- [ ] *Chain of Thought* (already announced at the end of "Attention is all you need" and "Un neurone, plusieurs concepts")
+
+## Existing material for the first articles
+
+Both files are outside this repository, under `Medaghri-Alaoui-Repositories/`:
+
+- `06_Video_Animation/myStudio/living-documentation-visual-studio-starter/4 My Videos/2026-12-20 Un neurone plusieurs concepts (version longue)/Proposition pour l'article - Du texte aux nombres.md`: tokens, embeddings and the full path of a prompt. Some of its sources are marked "à vérifier".
+- `02_Articles_Blog/arolla/ARTICLES/EN_REDACTION/LECTURE_LANGUAGE_AI_HANDBOOK_BRENNDOERFER/lecture_language_ai_handbook_draft.md`: from ASCII to UTF-8, with sources.
 
 ## Checking convention
 
-- `[ ]` or `[]` , ticket not started;
-- `[x] ~~Ticket XX - ...~~` , ticket done, struck through for quick scanning.
-
-## Recommended order
-
-1. [x] ~~Ticket 01 - Initialize the project~~
-2. [ ] Ticket 02 - First screen of the nominal flow
-
-> This is an example ticket for the user (remove this line once the real roadmap is written)
-
-## Ticket 01 - Initialize the project
-
-Goal: lay down the application foundations, ready to evolve.
-
-Tasks:
-
-- create the project structure (folder layout, baseline dependencies);
-- configure linting and formatting;
-- add a minimal layout and a routing system;
-- verify that the application starts locally.
-
-Acceptance criteria:
-
-- the application starts locally without errors;
-- the main routes exist;
-- the code is typed if the stack allows it;
-- no backend is required at this stage.
-
-## Ticket 02 - Complete me ...
+Check and strike through a topic once its article is published and its voice script is written: `[x] ~~Topic~~`.
