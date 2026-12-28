@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import dynamic from "next/dynamic";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug } from "@/lib/api";
 import { CMS_NAME } from "@/lib/constants";
@@ -8,6 +9,10 @@ import Container from "@/app/_components/container";
 import Header from "@/app/_components/header";
 import { PostBody } from "@/app/_components/post-body";
 import { PostHeader } from "@/app/_components/post-header";
+
+// Never published: the import disappears from the production build.
+const InlineEditor =
+  process.env.NODE_ENV === "development" ? dynamic(() => import("@/app/_components/dev/inline-editor")) : null;
 
 export default async function Post(props: Params) {
   const params = await props.params;
@@ -32,6 +37,7 @@ export default async function Post(props: Params) {
             author={post.author}
           />
           <PostBody content={content} />
+          {InlineEditor && <InlineEditor slug={post.slug} content={post.content} />}
         </article>
       </Container>
     </main>
@@ -64,6 +70,9 @@ export async function generateMetadata(props: Params): Promise<Metadata> {
     },
   };
 }
+
+// Every article is known at build time: any other URL is a 404.
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const posts = getAllPosts();
