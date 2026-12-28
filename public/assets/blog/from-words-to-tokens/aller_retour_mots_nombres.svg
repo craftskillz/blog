@@ -1,0 +1,94 @@
+<svg width="100%" viewBox="0 0 680 366" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#5F5E59"/></marker></defs>
+<rect x="0" y="0" width="680" height="366" fill="#FFFFFF"/>
+<rect x="30" y="16" width="154" height="128" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="107" y="39" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">1. Vos mots</text>
+<text x="107" y="55" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">ce que vous écrivez</text>
+<text x="49.4" y="87" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="115.2" lengthAdjust="spacingAndGlyphs">Le chat dort</text>
+<text x="44.6" y="117" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="124.8" lengthAdjust="spacingAndGlyphs">sur le canapé</text>
+<rect x="208" y="16" width="154" height="128" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="285" y="39" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">2. Des tokens</text>
+<text x="285" y="55" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">le texte est découpé</text>
+<rect x="227.4" y="68" width="19.2" height="27" fill="#D5C8F5"/><text x="227.4" y="87" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="19.2" lengthAdjust="spacingAndGlyphs">Le</text>
+<rect x="246.6" y="68" width="48.0" height="27" fill="#C4EBCB"/><text x="256.2" y="87" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="38.4" lengthAdjust="spacingAndGlyphs">chat</text>
+<rect x="294.6" y="68" width="48.0" height="27" fill="#FBDD9B"/><text x="304.2" y="87" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="38.4" lengthAdjust="spacingAndGlyphs">dort</text>
+<rect x="217.8" y="98" width="38.4" height="27" fill="#F8C1BE"/><text x="227.4" y="117" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="28.8" lengthAdjust="spacingAndGlyphs">sur</text>
+<rect x="256.2" y="98" width="28.8" height="27" fill="#B5DDF3"/><text x="265.8" y="117" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="19.2" lengthAdjust="spacingAndGlyphs">le</text>
+<rect x="285.0" y="98" width="67.2" height="27" fill="#D5C8F5"/><text x="294.6" y="117" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="57.6" lengthAdjust="spacingAndGlyphs">canapé</text>
+<rect x="386" y="16" width="154" height="128" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="463" y="39" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">3. Des nombres</text>
+<text x="463" y="55" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">trouvés dans la table</text>
+<rect x="398" y="65" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="424.0" y="79.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,241</text>
+<rect x="453" y="65" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="479.0" y="79.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">−0,118</text>
+<text x="520" y="79" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">…</text>
+<rect x="398" y="89" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="424.0" y="103.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">−0,134</text>
+<rect x="453" y="89" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="479.0" y="103.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,250</text>
+<text x="520" y="103" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">…</text>
+<rect x="398" y="113" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="424.0" y="127.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,076</text>
+<rect x="453" y="113" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="479.0" y="127.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,461</text>
+<text x="520" y="127" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">…</text>
+<rect x="386" y="184" width="154" height="128" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="463" y="207" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">4. Des nombres</text>
+<text x="463" y="223" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">ce que le LLM produit</text>
+<rect x="398" y="233" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="424.0" y="247.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,183</text>
+<rect x="453" y="233" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="479.0" y="247.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">−0,226</text>
+<text x="520" y="247" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">…</text>
+<rect x="398" y="257" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="424.0" y="271.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">−0,317</text>
+<rect x="453" y="257" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="479.0" y="271.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,094</text>
+<text x="520" y="271" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">…</text>
+<rect x="398" y="281" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="424.0" y="295.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,405</text>
+<rect x="453" y="281" width="52" height="21" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="479.0" y="295.35" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,268</text>
+<text x="520" y="295" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">…</text>
+<rect x="208" y="184" width="154" height="128" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="285" y="207" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">5. Des tokens</text>
+<text x="285" y="223" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">retrouvés dans la table</text>
+<rect x="241.8" y="236" width="19.2" height="27" fill="#D5C8F5"/><text x="241.8" y="255" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="19.2" lengthAdjust="spacingAndGlyphs">Il</text>
+<rect x="261.0" y="236" width="19.2" height="27" fill="#C4EBCB"/><text x="270.6" y="255" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">a</text>
+<rect x="280.2" y="236" width="48.0" height="27" fill="#FBDD9B"/><text x="289.8" y="255" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="38.4" lengthAdjust="spacingAndGlyphs">bien</text>
+<rect x="241.8" y="266" width="67.2" height="27" fill="#F8C1BE"/><text x="251.4" y="285" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="57.6" lengthAdjust="spacingAndGlyphs">raison</text>
+<rect x="309.0" y="266" width="19.2" height="27" fill="#B5DDF3"/><text x="318.6" y="285" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">!</text>
+<rect x="30" y="184" width="154" height="128" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="107" y="207" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">6. Des mots</text>
+<text x="107" y="223" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">ce que vous lisez</text>
+<text x="63.8" y="255" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="86.4" lengthAdjust="spacingAndGlyphs">Il a bien</text>
+<text x="68.6" y="285" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="76.8" lengthAdjust="spacingAndGlyphs">raison !</text>
+<line x1="186" y1="80" x2="204" y2="80" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="364" y1="80" x2="382" y2="80" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="382" y1="248" x2="364" y2="248" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="204" y1="248" x2="186" y2="248" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<g fill="none" stroke="#5F5E59" stroke-width="1.5"><path d="M543 80 H604 a8 8 0 0 1 8 8 V100" marker-end="url(#a)"/><path d="M612 224 V240 a8 8 0 0 1 -8 8 H546" marker-end="url(#a)"/></g>
+<g transform="translate(27 48)">
+<circle cx="556" cy="92" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="566" cy="74" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="585" cy="72" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="602" cy="78" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="613" cy="96" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="606" cy="116" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="586" cy="122" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="564" cy="113" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="556" cy="92" r="17" fill="#FBEFE6"/>
+<circle cx="566" cy="74" r="16" fill="#FBEFE6"/>
+<circle cx="585" cy="72" r="16" fill="#FBEFE6"/>
+<circle cx="602" cy="78" r="16" fill="#FBEFE6"/>
+<circle cx="613" cy="96" r="17" fill="#FBEFE6"/>
+<circle cx="606" cy="116" r="16" fill="#FBEFE6"/>
+<circle cx="586" cy="122" r="16" fill="#FBEFE6"/>
+<circle cx="564" cy="113" r="17" fill="#FBEFE6"/>
+<circle cx="585" cy="97" r="22" fill="#FBEFE6"/><g fill="none" stroke="#D9772B" stroke-width="2" stroke-linecap="round"><path d="M585 62 C579 76 591 84 585 97 C579 110 591 118 585 132"/><path d="M553 88 C562 82 570 88 568 98"/><path d="M561 116 C566 108 574 108 577 114"/><path d="M617 92 C608 86 600 91 602 101"/><path d="M609 119 C604 111 597 111 594 117"/></g></g>
+<text x="612" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">Le LLM</text>
+<text x="612" y="219" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">réfléchit</text>
+<text x="340" y="336" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">Schéma simplifié : en réalité, le LLM écrit sa réponse un token à la fois.</text>
+<text x="340" y="352" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">Nombres inventés pour l'illustration.</text>
+</svg>

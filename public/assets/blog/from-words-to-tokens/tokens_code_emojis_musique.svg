@@ -1,0 +1,38 @@
+<svg width="100%" viewBox="0 0 680 306" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#5F5E59"/></marker></defs>
+<rect x="0" y="0" width="680" height="306" fill="#FFFFFF"/>
+<rect x="30" y="16" width="620" height="88" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="340" y="40" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">Une ligne de code</text>
+<rect x="205.6" y="56" width="48.0" height="27" fill="#D5C8F5"/><text x="205.6" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="48.0" lengthAdjust="spacingAndGlyphs">const</text>
+<rect x="253.6" y="56" width="38.4" height="27" fill="#C4EBCB"/><text x="263.2" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="28.8" lengthAdjust="spacingAndGlyphs">add</text>
+<rect x="292.0" y="56" width="19.2" height="27" fill="#FBDD9B"/><text x="301.6" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">=</text>
+<rect x="311.2" y="56" width="19.2" height="27" fill="#F8C1BE"/><text x="320.8" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">(</text>
+<rect x="330.4" y="56" width="9.6" height="27" fill="#B5DDF3"/><text x="330.4" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">a</text>
+<rect x="340.0" y="56" width="9.6" height="27" fill="#D5C8F5"/><text x="340.0" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">,</text>
+<rect x="349.6" y="56" width="19.2" height="27" fill="#C4EBCB"/><text x="359.2" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">b</text>
+<rect x="368.8" y="56" width="9.6" height="27" fill="#FBDD9B"/><text x="368.8" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">)</text>
+<rect x="378.4" y="56" width="28.8" height="27" fill="#F8C1BE"/><text x="388.0" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="19.2" lengthAdjust="spacingAndGlyphs">=&gt;</text>
+<rect x="407.2" y="56" width="19.2" height="27" fill="#B5DDF3"/><text x="416.8" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">a</text>
+<rect x="426.4" y="56" width="19.2" height="27" fill="#D5C8F5"/><text x="436.0" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="445.6" y="56" width="19.2" height="27" fill="#C4EBCB"/><text x="455.2" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">b</text>
+<rect x="464.8" y="56" width="9.6" height="27" fill="#FBDD9B"/><text x="464.8" y="75" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="9.6" lengthAdjust="spacingAndGlyphs">;</text>
+<rect x="30" y="120" width="300" height="130" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="180" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">Des émojis, des notes de musique</text>
+<text x="180" y="161" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">les plus courants tiennent en un seul token</text>
+<rect x="62" y="184" width="44" height="40" fill="#D5C8F5"/><text x="84" y="212" text-anchor="middle" font-size="22" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, Segoe UI Symbol, sans-serif" fill="#141413">😀</text>
+<rect x="110" y="184" width="44" height="40" fill="#C4EBCB"/><text x="132" y="212" text-anchor="middle" font-size="22" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, Segoe UI Symbol, sans-serif" fill="#141413">😂</text>
+<rect x="158" y="184" width="44" height="40" fill="#FBDD9B"/><text x="180" y="212" text-anchor="middle" font-size="22" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, Segoe UI Symbol, sans-serif" fill="#141413">👍</text>
+<rect x="206" y="184" width="44" height="40" fill="#F8C1BE"/><text x="228" y="212" text-anchor="middle" font-size="22" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, Segoe UI Symbol, sans-serif" fill="#141413">♪</text>
+<rect x="254" y="184" width="44" height="40" fill="#B5DDF3"/><text x="276" y="212" text-anchor="middle" font-size="22" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, Segoe UI Symbol, sans-serif" fill="#141413">♫</text>
+<rect x="350" y="120" width="300" height="130" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="500" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">Deux chats, un token en commun</text>
+<text x="500" y="161" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">leurs octets, tels que les écrit UTF-8</text>
+<text x="408" y="194" text-anchor="middle" font-size="22" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, Segoe UI Symbol, sans-serif">🐱</text>
+<rect x="450.4" y="172" width="76.8" height="27" fill="#D5C8F5"/><text x="450.4" y="191" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="76.8" lengthAdjust="spacingAndGlyphs">F0 9F 90</text>
+<rect x="527.2" y="172" width="38.4" height="27" fill="#E8E6DF"/><text x="536.8" y="191" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="19.2" lengthAdjust="spacingAndGlyphs">B1</text>
+<text x="408" y="230" text-anchor="middle" font-size="22" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, Segoe UI Symbol, sans-serif">🐈</text>
+<rect x="450.4" y="208" width="76.8" height="27" fill="#D5C8F5"/><text x="450.4" y="227" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="76.8" lengthAdjust="spacingAndGlyphs">F0 9F 90</text>
+<rect x="527.2" y="208" width="38.4" height="27" fill="#E8E6DF"/><text x="536.8" y="227" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="19.2" lengthAdjust="spacingAndGlyphs">88</text>
+<text x="340" y="274" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">Chaque couleur est un token.</text>
+<text x="340" y="290" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">Vrais découpages, obtenus avec le tokenizer o200k_base d'OpenAI.</text>
+</svg>

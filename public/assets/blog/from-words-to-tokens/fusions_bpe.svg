@@ -1,0 +1,142 @@
+<svg width="100%" viewBox="0 52 680 422" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#5F5E59"/></marker></defs>
+<rect x="0" y="0" width="680" height="478" fill="#FFFFFF"/>
+<rect x="30" y="68" width="620" height="66" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="46" y="96" text-anchor="start" font-size="13" font-weight="700" fill="#141413">Départ</text>
+<text x="46" y="115" text-anchor="start" font-size="11.5" font-weight="400" fill="#5F5E59">des lettres seules</text>
+<rect x="166" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="175.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">c</text>
+<rect x="187" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="196.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">h</text>
+<rect x="208" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="217.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">a</text>
+<rect x="229" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="238.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">t</text>
+<rect x="274" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="283.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">c</text>
+<rect x="295" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="304.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">h</text>
+<rect x="316" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="325.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">a</text>
+<rect x="337" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="346.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">t</text>
+<rect x="358" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="367.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">o</text>
+<rect x="379" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="388.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<rect x="416" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="425.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">c</text>
+<rect x="437" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="446.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">h</text>
+<rect x="458" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="467.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">a</text>
+<rect x="479" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="488.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<rect x="500" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="509.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">t</text>
+<rect x="540" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="549.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">c</text>
+<rect x="561" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="570.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">h</text>
+<rect x="582" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="591.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">i</text>
+<rect x="603" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="612.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">e</text>
+<rect x="624" y="86" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="633.5" y="105.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<line x1="340" y1="135" x2="340" y2="148" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="30" y="150" width="620" height="66" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="46" y="178" text-anchor="start" font-size="13" font-weight="700" fill="#141413">Fusion 1</text>
+<text x="46" y="197" text-anchor="start" font-size="11.5" font-weight="600" fill="#B35F1E">c + h : 4 fois</text>
+<rect x="166" y="168" width="26" height="30" rx="6" fill="#FBEFE6" stroke="#D9772B"/>
+<text x="179.0" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">ch</text>
+<rect x="194" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="203.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">a</text>
+<rect x="215" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="224.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">t</text>
+<rect x="274" y="168" width="26" height="30" rx="6" fill="#FBEFE6" stroke="#D9772B"/>
+<text x="287.0" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">ch</text>
+<rect x="302" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="311.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">a</text>
+<rect x="323" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="332.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">t</text>
+<rect x="344" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="353.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">o</text>
+<rect x="365" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="374.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<rect x="416" y="168" width="26" height="30" rx="6" fill="#FBEFE6" stroke="#D9772B"/>
+<text x="429.0" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">ch</text>
+<rect x="444" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="453.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">a</text>
+<rect x="465" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="474.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<rect x="486" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="495.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">t</text>
+<rect x="540" y="168" width="26" height="30" rx="6" fill="#FBEFE6" stroke="#D9772B"/>
+<text x="553.0" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">ch</text>
+<rect x="568" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="577.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">i</text>
+<rect x="589" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="598.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">e</text>
+<rect x="610" y="168" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="619.5" y="187.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<line x1="340" y1="217" x2="340" y2="230" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="30" y="232" width="620" height="66" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="46" y="260" text-anchor="start" font-size="13" font-weight="700" fill="#141413">Fusion 2</text>
+<text x="46" y="279" text-anchor="start" font-size="11.5" font-weight="600" fill="#B35F1E">ch + a : 3 fois</text>
+<rect x="166" y="250" width="33" height="30" rx="6" fill="#FBEFE6" stroke="#D9772B"/>
+<text x="182.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">cha</text>
+<rect x="201" y="250" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="210.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">t</text>
+<rect x="274" y="250" width="33" height="30" rx="6" fill="#FBEFE6" stroke="#D9772B"/>
+<text x="290.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">cha</text>
+<rect x="309" y="250" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="318.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">t</text>
+<rect x="330" y="250" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="339.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">o</text>
+<rect x="351" y="250" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="360.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<rect x="416" y="250" width="33" height="30" rx="6" fill="#FBEFE6" stroke="#D9772B"/>
+<text x="432.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">cha</text>
+<rect x="451" y="250" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="460.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<rect x="472" y="250" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="481.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">t</text>
+<rect x="540" y="250" width="26" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="553.0" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">ch</text>
+<rect x="568" y="250" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="577.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">i</text>
+<rect x="589" y="250" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="598.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">e</text>
+<rect x="610" y="250" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="619.5" y="269.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<line x1="340" y1="299" x2="340" y2="312" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="30" y="314" width="620" height="66" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="46" y="342" text-anchor="start" font-size="13" font-weight="700" fill="#141413">Fusion 3</text>
+<text x="46" y="361" text-anchor="start" font-size="11.5" font-weight="600" fill="#B35F1E">cha + t : 2 fois</text>
+<rect x="166" y="332" width="40" height="30" rx="6" fill="#FBEFE6" stroke="#D9772B"/>
+<text x="186.0" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">chat</text>
+<rect x="274" y="332" width="40" height="30" rx="6" fill="#FBEFE6" stroke="#D9772B"/>
+<text x="294.0" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">chat</text>
+<rect x="316" y="332" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="325.5" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">o</text>
+<rect x="337" y="332" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="346.5" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<rect x="416" y="332" width="33" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="432.5" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">cha</text>
+<rect x="451" y="332" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="460.5" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<rect x="472" y="332" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="481.5" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">t</text>
+<rect x="540" y="332" width="26" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="553.0" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">ch</text>
+<rect x="568" y="332" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="577.5" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">i</text>
+<rect x="589" y="332" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="598.5" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">e</text>
+<rect x="610" y="332" width="19" height="30" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="619.5" y="351.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">n</text>
+<rect x="30" y="400" width="620" height="58" rx="8" fill="#E9EFF7" stroke="#BBCDE6"/>
+<text x="340" y="424" text-anchor="middle" font-size="12" font-weight="600" fill="#141413">Un mot jamais vu, « achat », se découpe quand même : a + chat.</text>
+<text x="340" y="443" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">Un vrai tokenizer fait la même chose, avec des dizaines de milliers de fusions.</text>
+</svg>

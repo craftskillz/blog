@@ -1,0 +1,84 @@
+<svg width="100%" viewBox="0 36 680 370" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#5F5E59"/></marker></defs>
+<rect x="0" y="0" width="680" height="410" fill="#FFFFFF"/>
+<circle cx="100" cy="84" r="19" fill="#E6EEF8" stroke="#3B6FB6" stroke-width="2"/><path d="M62 146 C62 116 80 108 100 108 C120 108 138 116 138 146 Z" fill="#E6EEF8" stroke="#3B6FB6" stroke-width="2" stroke-linejoin="round"/>
+<text x="100" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">Vous</text>
+<path d="M292 62 H388 a10 10 0 0 1 10 10 V122 a10 10 0 0 1 -10 10 H326 L308 148 V132 H292 a10 10 0 0 1 -10 -10 V72 a10 10 0 0 1 10 -10 Z" fill="#F7F6F2" stroke="#5F5E59" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="322" cy="90" r="5" fill="#3D3D3A"/><circle cx="358" cy="90" r="5" fill="#3D3D3A"/><path d="M324 108 Q340 120 356 108" fill="none" stroke="#3D3D3A" stroke-width="2.5" stroke-linecap="round"/>
+<text x="340" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">Le chatbot</text>
+<text x="340" y="186" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">Claude, ChatGPT…</text>
+<circle cx="556" cy="92" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="566" cy="74" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="585" cy="72" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="602" cy="78" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="613" cy="96" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="606" cy="116" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="586" cy="122" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="564" cy="113" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/>
+<circle cx="556" cy="92" r="17" fill="#FBEFE6"/>
+<circle cx="566" cy="74" r="16" fill="#FBEFE6"/>
+<circle cx="585" cy="72" r="16" fill="#FBEFE6"/>
+<circle cx="602" cy="78" r="16" fill="#FBEFE6"/>
+<circle cx="613" cy="96" r="17" fill="#FBEFE6"/>
+<circle cx="606" cy="116" r="16" fill="#FBEFE6"/>
+<circle cx="586" cy="122" r="16" fill="#FBEFE6"/>
+<circle cx="564" cy="113" r="17" fill="#FBEFE6"/>
+<circle cx="585" cy="97" r="22" fill="#FBEFE6"/><g fill="none" stroke="#D9772B" stroke-width="2" stroke-linecap="round"><path d="M585 62 C579 76 591 84 585 97 C579 110 591 118 585 132"/><path d="M553 88 C562 82 570 88 568 98"/><path d="M561 116 C566 108 574 108 577 114"/><path d="M617 92 C608 86 600 91 602 101"/><path d="M609 119 C604 111 597 111 594 117"/></g>
+<text x="585" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">Le LLM</text>
+<text x="585" y="186" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">le cerveau derrière</text>
+<line x1="156" y1="100" x2="266" y2="100" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="211" y="88" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">des mots</text>
+<line x1="414" y1="100" x2="522" y2="100" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="468" y="88" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">des tokens</text>
+<path d="M211 112 V206 H122 V216" fill="none" stroke="#C9C7BF" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M468 112 V206 H340 V216" fill="none" stroke="#C9C7BF" stroke-width="1.5" stroke-dasharray="4 4"/>
+<path d="M585 194 V206 H558 V216" fill="none" stroke="#C9C7BF" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="30" y="220" width="184" height="130" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="122" y="242" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">1. Des mots</text>
+<text x="122" y="259" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">ce que vous écrivez</text>
+<rect x="248" y="220" width="184" height="130" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="340" y="242" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">2. Des tokens</text>
+<text x="340" y="259" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">ce que le chatbot transmet</text>
+<rect x="466" y="220" width="184" height="130" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="558" y="242" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">3. Des nombres</text>
+<text x="558" y="259" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">ce que le LLM utilise</text>
+<line x1="217" y1="298" x2="244" y2="298" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="435" y1="298" x2="462" y2="298" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="64.4" y="293" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="115.2" lengthAdjust="spacingAndGlyphs">Le chat dort</text>
+<text x="59.6" y="323" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="124.8" lengthAdjust="spacingAndGlyphs">sur le canapé</text>
+<rect x="282.4" y="274" width="19.2" height="27" fill="#D5C8F5"/>
+<text x="282.4" y="293" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="19.2" lengthAdjust="spacingAndGlyphs">Le</text>
+<rect x="301.6" y="274" width="48.0" height="27" fill="#C4EBCB"/>
+<text x="311.2" y="293" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="38.4" lengthAdjust="spacingAndGlyphs">chat</text>
+<rect x="349.6" y="274" width="48.0" height="27" fill="#FBDD9B"/>
+<text x="359.2" y="293" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="38.4" lengthAdjust="spacingAndGlyphs">dort</text>
+<rect x="272.8" y="304" width="38.4" height="27" fill="#F8C1BE"/>
+<text x="282.4" y="323" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="28.8" lengthAdjust="spacingAndGlyphs">sur</text>
+<rect x="311.2" y="304" width="28.8" height="27" fill="#B5DDF3"/>
+<text x="320.8" y="323" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="19.2" lengthAdjust="spacingAndGlyphs">le</text>
+<rect x="340.0" y="304" width="67.2" height="27" fill="#D5C8F5"/>
+<text x="349.6" y="323" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="57.6" lengthAdjust="spacingAndGlyphs">canapé</text>
+<rect x="476" y="270" width="47" height="20" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="499.5" y="283.85" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,241</text>
+<rect x="526" y="270" width="47" height="20" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="549.5" y="283.85" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">−0,118</text>
+<rect x="576" y="270" width="47" height="20" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="599.5" y="283.85" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,532</text>
+<text x="635" y="284" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">…</text>
+<rect x="476" y="293" width="47" height="20" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="499.5" y="306.85" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">−0,134</text>
+<rect x="526" y="293" width="47" height="20" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="549.5" y="306.85" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,250</text>
+<rect x="576" y="293" width="47" height="20" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="599.5" y="306.85" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,127</text>
+<text x="635" y="307" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">…</text>
+<rect x="476" y="316" width="47" height="20" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="499.5" y="329.85" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,076</text>
+<rect x="526" y="316" width="47" height="20" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="549.5" y="329.85" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">0,461</text>
+<rect x="576" y="316" width="47" height="20" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="599.5" y="329.85" text-anchor="middle" font-size="11" font-weight="600" fill="#2D5A99">−0,289</text>
+<text x="635" y="330" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">…</text>
+<text x="340" y="374" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">Schéma simplifié pour vulgariser : en réalité, ce n'est pas le chatbot lui-même qui découpe le texte,</text>
+<text x="340" y="390" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">mais un petit programme placé juste avant le LLM, le tokenizer.</text>
+</svg>

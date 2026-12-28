@@ -1,0 +1,58 @@
+<svg width="100%" viewBox="0 0 680 208" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#5F5E59"/></marker></defs>
+<rect x="0" y="0" width="680" height="208" fill="#FFFFFF"/>
+<rect x="30" y="16" width="620" height="176" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<rect x="48" y="30" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="92.0" y="48.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,241</text>
+<rect x="142" y="30" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="186.0" y="48.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">−0,118</text>
+<rect x="236" y="30" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="280.0" y="48.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,532</text>
+<rect x="330" y="30" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="374.0" y="48.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,207</text>
+<rect x="424" y="30" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="468.0" y="48.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">−0,514</text>
+<rect x="518" y="30" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="562.0" y="48.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,093</text>
+<text x="628" y="48" text-anchor="middle" font-size="14" font-weight="600" fill="#5F5E59">…</text>
+<rect x="48" y="64" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="92.0" y="82.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">−0,134</text>
+<rect x="142" y="64" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="186.0" y="82.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,250</text>
+<rect x="236" y="64" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="280.0" y="82.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,127</text>
+<rect x="330" y="64" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="374.0" y="82.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">−0,245</text>
+<rect x="424" y="64" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="468.0" y="82.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,318</text>
+<rect x="518" y="64" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="562.0" y="82.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">−0,402</text>
+<text x="628" y="82" text-anchor="middle" font-size="14" font-weight="600" fill="#5F5E59">…</text>
+<rect x="48" y="98" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="92.0" y="116.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,076</text>
+<rect x="142" y="98" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="186.0" y="116.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,461</text>
+<rect x="236" y="98" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="280.0" y="116.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">−0,289</text>
+<rect x="330" y="98" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="374.0" y="116.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,153</text>
+<rect x="424" y="98" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="468.0" y="116.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,022</text>
+<rect x="518" y="98" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="562.0" y="116.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,375</text>
+<text x="628" y="116" text-anchor="middle" font-size="14" font-weight="600" fill="#5F5E59">…</text>
+<rect x="48" y="132" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="92.0" y="150.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,398</text>
+<rect x="142" y="132" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="186.0" y="150.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">−0,057</text>
+<rect x="236" y="132" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="280.0" y="150.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,164</text>
+<rect x="330" y="132" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="374.0" y="150.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">−0,331</text>
+<rect x="424" y="132" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="468.0" y="150.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,249</text>
+<rect x="518" y="132" width="88" height="28" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="562.0" y="150.2" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">0,110</text>
+<text x="628" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="#5F5E59">…</text>
+<text x="340" y="180" text-anchor="middle" font-size="14" font-weight="600" fill="#5F5E59">…</text>
+</svg>
