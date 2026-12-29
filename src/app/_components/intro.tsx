@@ -16,7 +16,13 @@ export function Intro() {
             link="https://manifesto.softwarecraftsmanship.org/"
             target="_blank"
           />{" "}
-          qui s'intéresse à <RainbowLink text="l'IA" />.
+          qui s'intéresse à{" "}
+          <RainbowLink
+            text="l'IA"
+            link="https://ai-manifesto.software-craftsmanship.dev"
+            target="_blank"
+          />
+          .
         </h4>
         <p className="text-base italic opacity-70 mt-2">
           Tenter de simplifier ce qui paraît compliqué.

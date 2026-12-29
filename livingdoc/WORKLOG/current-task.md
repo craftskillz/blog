@@ -1,6 +1,6 @@
 ---
 **date:** 2026-12-29
-**status:** Attention article rewritten in `_posts/`, not committed; voice script to write
+**status:** Attention article rewritten and committed (`ac47844`); voice script written, to record
 **description:** Shared resume point between AI assistants to track the current task, its status, the files touched, the verifications, and the next action.
 **tags:** worklog, handoff, progress, resume, ai-agents
 ---
@@ -11,7 +11,7 @@ This document is the shared resume point between AI assistants. Every agent must
 
 ## Current status
 
-Conventions of the LLM series written. First article, on the tokenizer: published on 2026-12-28, with its video. Second article, on embeddings: approved by the author, committed (`02e0fdc`), voice script written. Third article, on attention: rewrite of "Attention is all you need", approved by the author, in `_posts/`, not yet committed or pushed.
+Conventions of the LLM series written. First article, on the tokenizer: published on 2026-12-28, with its video. Second article, on embeddings: approved by the author, committed (`02e0fdc`), voice script written. Third article, on attention: rewrite of "Attention is all you need", approved by the author, committed (`ac47844`).
 
 ## Current task
 
@@ -33,7 +33,7 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 ## Next recommended action
 
-The author commits and pushes the attention article, together with the correction of "Un neurone, plusieurs concepts". Write its voice script.
+The author records the voice from `Script voix.md` (video studio, folder `4 My Videos/2026-12-29 Attention is all you need/`).
 
 The author commits and pushes the article, then records the voice from `Script voix.md` (video studio, folder `4 My Videos/2026-12-29 Des tokens aux vecteurs/`). Once online: check the live page, tick the topic in `ROADMAP.md`, write its WORKLOG record, add the video link to the article.
 
