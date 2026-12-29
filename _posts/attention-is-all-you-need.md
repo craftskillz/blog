@@ -2,7 +2,7 @@
 title: "Attention is all you need"
 excerpt: "Dans la table d'un LLM, « chat » évoque davantage une discussion qu'un félin. Pourtant, dès que vous parlez d'un chat qui dort, le modèle comprend. Entre les deux, les mots se sont regardés : c'est l'attention."
 coverImage: "/assets/blog/attention-is-all-you-need/cover-v2.jpg"
-date: "2026-12-29T15:12:37.000Z"
+date: "2026-12-22T10:00:00.000Z"
 author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:

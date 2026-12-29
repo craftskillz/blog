@@ -2,7 +2,7 @@
 title: "Des tokens aux vecteurs"
 excerpt: "Pour un LLM, « chat » n'est qu'une série de nombres. Comment des nombres peuvent-ils dire qu'un chat ressemble davantage à un chien qu'à un canapé ? Il suffit de les regarder autrement : comme des flèches dans l'espace."
 coverImage: "/assets/blog/from-tokens-to-vectors/cover.jpg"
-date: "2026-12-29T11:09:29.000Z"
+date: "2026-12-19T10:00:00.000Z"
 author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:

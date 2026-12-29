@@ -2,7 +2,7 @@
 title: "Des mots aux tokens"
 excerpt: "On parle aux LLM en langage naturel, et pourtant ils ne comprennent pas les mots. Entre nos phrases et les nombres qu'ils manipulent, il y a une étape discrète, que l'on connaît surtout par la facture : les tokens."
 coverImage: "/assets/blog/from-words-to-tokens/cover.jpg"
-date: "2026-12-28T21:40:42.000Z"
+date: "2026-12-13T10:00:00.000Z"
 author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:

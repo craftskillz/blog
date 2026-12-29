@@ -2,7 +2,7 @@
 title: "Faire tenir un LLM sur son ordinateur"
 excerpt: "Un LLM de 65 Go ne tient pas sur votre ordinateur. Le même, en 20 Go, oui. Il n'a pourtant perdu aucun de ses 32 milliards de poids. Que lui a-t-on retiré, et comment fait-il pour répondre presque aussi bien ?"
 coverImage: "/assets/blog/shrinking-an-llm/cover.jpg"
-date: "2026-12-29T23:26:03.000Z"
+date: "2026-12-26T10:00:00.000Z"
 author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:

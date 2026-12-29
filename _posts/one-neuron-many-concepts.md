@@ -2,7 +2,7 @@
 title: "Un neurone, plusieurs concepts"
 excerpt: "Un LLM compte des millions de neurones et range ses mots dans des espaces à des milliers de dimensions. On imagine volontiers un neurone par concept, bien rangé dans son coin. La réalité est plus étonnante : le modèle range bien plus d'idées qu'il n'a de place."
 coverImage: "/assets/blog/one-neuron-many-concepts/cover-v2.jpg"
-date: "2026-12-20T21:29:36.000Z"
+date: "2026-12-10T10:00:00.000Z"
 author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:
