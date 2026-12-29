@@ -50,6 +50,24 @@
   @apply whitespace-pre-wrap;
 }
 
+.markdown table {
+  @apply my-8 w-full border-collapse text-base leading-normal;
+}
+
+.markdown th,
+.markdown td {
+  @apply border border-gray-300 px-4 py-2.5 align-top;
+}
+
+.markdown th {
+  @apply bg-gray-100 text-gray-800 font-semibold;
+}
+
+/* Keep the alignment set in Markdown (`---:`) */
+.markdown th:not([align]) {
+  @apply text-left;
+}
+
 .markdown a:not([data-footnote-ref]):not([data-footnote-backref]) {
   @apply text-blue-600 underline underline-offset-2 hover:text-blue-800;
 }
