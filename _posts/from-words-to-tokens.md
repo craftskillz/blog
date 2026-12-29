@@ -7,6 +7,9 @@ author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:
   url: "/assets/blog/from-words-to-tokens/cover.jpg"
+video:
+  url: "https://youtu.be/gt9R4bBsNoQ"
+  thumbnail: "/assets/blog/from-words-to-tokens/video.jpg"
 ---
 
 Quand on parle à un LLM, on le fait en langage naturel le plus souvent via un chatbot comme ChatGPT, et il nous répond dans la même langue que celle que nous avons employée pour nous adresser à lui, que ce soit en français, en anglais, en arabe ou en japonais. <br>
@@ -23,9 +26,6 @@ On parle donc à notre chatbot (Claude, ChatGPT…) avec des mots, et c'est lui 
 En chemin, ces mots deviennent ce qu'on appelle des **tokens**.
 
 ![Vous écrivez « Le chat dort sur le canapé » au chatbot, comme Claude ou ChatGPT ; le chatbot transmet la phrase au LLM, le cerveau derrière, sous forme de tokens : des morceaux de texte surlignés chacun d'une couleur ; dans le LLM, ces tokens deviennent des nombres](/assets/blog/from-words-to-tokens/vous_chatbot_llm.svg)
-
-> [!TIP]
-> Vous préférez regarder plutôt que lire ? Cet article existe aussi <a href="https://youtu.be/gt9R4bBsNoQ" target="_blank">en vidéo sur YouTube</a>.
 
 ## C'est quoi exactement un token ?
 

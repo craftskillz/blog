@@ -84,6 +84,16 @@ Once the author has approved the article, write the script for the video recordi
 - End the file with recording tips: words to spell out, pauses to mark.
 - The script covers the voice only. Scenes, chapters, title and description are made in the studio, with its own process.
 
+## Link to the video
+
+Once the video is public, add it to the frontmatter of the article: a card with the thumbnail then shows under the date. Save the thumbnail as `video.jpg` (640×360) in the assets of the article. No callout in the text.
+
+```yaml
+video:
+  url: "https://youtu.be/<id>"
+  thumbnail: "/assets/blog/<slug>/video.jpg"
+```
+
 ## Links between articles
 
 - The introduction refers to the previous article of the series, and the conclusion opens onto the next.

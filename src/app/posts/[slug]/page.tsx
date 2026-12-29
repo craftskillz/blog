@@ -35,6 +35,7 @@ export default async function Post(props: Params) {
             coverImage={post.coverImage}
             date={post.date}
             author={post.author}
+            video={post.video}
           />
           <PostBody content={content} />
           {InlineEditor && <InlineEditor slug={post.slug} content={post.content} />}

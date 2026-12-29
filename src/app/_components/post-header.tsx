@@ -2,16 +2,19 @@ import Avatar from "./avatar";
 import CoverImage from "./cover-image";
 import DateFormatter from "./date-formatter";
 import { PostTitle } from "@/app/_components/post-title";
+import { VideoCard } from "@/app/_components/video-card";
 import { type Author } from "@/interfaces/author";
+import { type Video } from "@/interfaces/post";
 
 type Props = {
   title: string;
   coverImage: string;
   date: string;
   author: Author;
+  video?: Video;
 };
 
-export function PostHeader({ title, coverImage, date, author }: Props) {
+export function PostHeader({ title, coverImage, date, author, video }: Props) {
   return (
     <>
       <PostTitle>{title}</PostTitle>
@@ -28,6 +31,7 @@ export function PostHeader({ title, coverImage, date, author }: Props) {
         <div className="mb-6 text-lg">
           <DateFormatter dateString={date} />
         </div>
+        {video && <VideoCard {...video} />}
       </div>
     </>
   );

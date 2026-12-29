@@ -7,6 +7,9 @@ author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:
   url: "/assets/blog/one-neuron-many-concepts/cover-v2.jpg"
+video:
+  url: "https://youtu.be/KUo0Y1tNTD8"
+  thumbnail: "/assets/blog/one-neuron-many-concepts/video.jpg"
 ---
 
 Je suis en ce moment une formation sur les réseaux de neurones. Elle introduit beaucoup de concepts, et chacun d'eux soulève une question dans mon esprit. L'une d'elles, sur la façon dont les neurones se partagent les concepts, m'a suffisamment occupé pour que j'aie envie de la partager.
