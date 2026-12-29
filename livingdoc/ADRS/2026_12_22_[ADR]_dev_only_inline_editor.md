@@ -18,6 +18,7 @@ The author reviews articles in the local site and wants to correct the text ther
 - `src/app/_components/dev/inline-editor.tsx` is imported by the article page only when `NODE_ENV` is `development`.
 - In development, `markdownToHtml` marks each top-level block with its lines (`data-source-lines`).
 - The editor shows raw Markdown, not formatted text: no HTML to Markdown conversion, so the file holds exactly what was typed.
+- In a paragraph, Shift+Enter inserts `<br>` and a line break, visible in the field; a second one in a row replaces them with a blank line (new paragraph). Quotes and callouts do the same and add the `>` of each new line. In every other block (code, list, table, title) it inserts a plain line break.
 
 ## Consequences
 

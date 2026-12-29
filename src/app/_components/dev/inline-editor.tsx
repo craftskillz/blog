@@ -7,6 +7,13 @@ const SOURCE_LINES_SELECTOR = "[data-source-lines]";
 const SAVE_ENDPOINT = "/api/dev/blocks";
 const CONFLICT_STATUS = 409;
 const INDENT = "  ";
+const LINE_BREAK = "<br>";
+const ENDS_WITH_BREAK_RE = /<br\s*\/?>[ \t]*$/i;
+/** The `>` is there when the break was made in a quote. */
+const ENDS_WITH_BREAK_AND_NEWLINE_RE = /[ \t]*<br\s*\/?>[ \t]*\n(?:>[ \t]*)?$/i;
+const QUOTE_PREFIX_RE = /^\s*>\s?/;
+/** A title, a list item, a table row, a code fence or a callout type: no `<br>` at the end of these lines. */
+const BLOCK_MARKER_RE = /^\s*(#{1,6}\s|[-*+]\s|\d+[.)]\s|>|\||```|\[!\w+(\s+inline)?\]\s*$)/;
 const FIELD_CLASSES =
   "block w-full my-4 p-3 rounded-md border-2 border-blue-600 bg-white text-gray-900 font-mono text-sm leading-relaxed outline-none resize-none overflow-hidden";
 const MESSAGE_CLASSES = "mb-4 text-sm font-semibold text-rose-600";
@@ -19,6 +26,32 @@ type Props = {
   /** The Markdown of the article, without its frontmatter. */
   content: string;
 };
+
+const isQuote = (markdown: string) => QUOTE_PREFIX_RE.test(markdown);
+
+/**
+ * In a paragraph, one line break shows on the page as `<br>`; a second one in a row starts a new paragraph.
+ * Same thing in a quote or a callout, where each new line also gets its `>`.
+ */
+function insertLineBreak(field: HTMLTextAreaElement) {
+  const { selectionStart, selectionEnd } = field;
+  const inQuote = isQuote(field.value);
+  const newLine = inQuote ? "\n> " : "\n";
+  const before = field.value.slice(0, selectionStart);
+  const fullLine = before.slice(before.lastIndexOf("\n") + 1);
+  const line = inQuote ? fullLine.replace(QUOTE_PREFIX_RE, "") : fullLine;
+  const previousBreak = before.match(ENDS_WITH_BREAK_AND_NEWLINE_RE);
+
+  let inserted = `${LINE_BREAK}${newLine}`;
+  if (previousBreak) {
+    field.setSelectionRange(selectionStart - previousBreak[0].length, selectionEnd);
+    inserted = inQuote ? `\n>${newLine}` : "\n\n";
+  } else if (line.trim() === "" || ENDS_WITH_BREAK_RE.test(line) || BLOCK_MARKER_RE.test(line)) {
+    inserted = newLine;
+  }
+  // Unlike a direct change of the value, this keeps the undo history.
+  document.execCommand("insertText", false, inserted);
+}
 
 /** Dev server only: a double click on a block of the article edits its Markdown in place. */
 export default function InlineEditor({ slug, content }: Props) {
@@ -103,6 +136,9 @@ export default function InlineEditor({ slug, content }: Props) {
         } else if (event.key === "Enter" && !event.shiftKey) {
           event.preventDefault();
           void save(false);
+        } else if (event.key === "Enter" && (block.tagName === "P" || isQuote(original))) {
+          event.preventDefault();
+          insertLineBreak(field);
         } else if (event.key === "Tab" && !event.shiftKey) {
           event.preventDefault();
           document.execCommand("insertText", false, INDENT);
@@ -133,7 +169,7 @@ export default function InlineEditor({ slug, content }: Props) {
 
   return (
     <div className="fixed bottom-4 right-4 z-50 rounded-md bg-gray-900/80 px-3 py-1.5 text-xs text-white print:hidden">
-      Mode dev : double-clic pour modifier · Entrée enregistre · Maj+Entrée va à la ligne · Échap annule
+      Mode dev : double-clic pour modifier · Entrée enregistre · Maj+Entrée va à la ligne (deux fois : nouveau paragraphe) · Échap annule
     </div>
   );
 }

@@ -1,0 +1,59 @@
+<svg width="100%" viewBox="0 0 680 422" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#8A8880"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#3B6FB6"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#D9772B"/></marker></defs>
+<rect x="0" y="0" width="680" height="422" fill="#FFFFFF"/>
+<rect x="150" y="18" width="380" height="92" rx="4" fill="#E6EEF8" stroke="#3B6FB6"/>
+<rect x="171.0" y="32" width="50" height="26" fill="#D5C8F5"/><text x="196.0" y="50.0" text-anchor="middle" font-size="15" font-weight="400" fill="#141413" font-family="ui-monospace, Menlo, Consolas, monospace">chat</text>
+<text x="236.0" y="48.0" text-anchor="start" font-size="12" font-weight="700" fill="#2D5A99">Ma question</text>
+<text x="340.0" y="76.0" text-anchor="middle" font-size="13" font-weight="400" fill="#141413">« Je peux avoir plusieurs sens.</text>
+<text x="340.0" y="95.0" text-anchor="middle" font-size="13" font-weight="400" fill="#141413">Qui peut m'aider à savoir lequel ? »</text>
+<line x1="188.4" y1="112.0" x2="95.5" y2="148.0" stroke="#C9A98F" stroke-width="1.5" marker-end="url(#g)"/>
+<rect x="20" y="152" width="151" height="216" rx="4" fill="#FFFBEA" stroke="#E8DDB0" stroke-width="1"/>
+<rect x="75.0" y="166" width="41" height="26" fill="#D5C8F5"/><text x="95.5" y="184.0" text-anchor="middle" font-size="15" font-weight="400" fill="#141413" font-family="ui-monospace, Menlo, Consolas, monospace">Sur</text>
+<text x="95.5" y="212.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5A99">Mon étiquette</text>
+<text x="95.5" y="230.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">je situe</text>
+<text x="95.5" y="246.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">quelque chose</text>
+<text x="95.5" y="274.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5A99">Mon contenu</text>
+<text x="95.5" y="292.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">il est question</text>
+<text x="95.5" y="308.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">d'un lieu</text>
+<line x1="34.0" y1="322.0" x2="157.0" y2="322.0" stroke="#E8DDB0" stroke-width="1"/>
+<text x="95.5" y="341.0" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">score 0,0</text>
+<text x="95.5" y="359.0" text-anchor="middle" font-size="14" font-weight="700" fill="#5F5E59">5 %</text>
+<line x1="289.5" y1="112.0" x2="258.5" y2="148.0" stroke="#C9A98F" stroke-width="1.5" marker-end="url(#g)"/>
+<rect x="183" y="152" width="151" height="216" rx="4" fill="#FFFBEA" stroke="#E8DDB0" stroke-width="1"/>
+<rect x="224.5" y="166" width="68" height="26" fill="#FBDD9B"/><text x="258.5" y="184.0" text-anchor="middle" font-size="15" font-weight="400" fill="#141413" font-family="ui-monospace, Menlo, Consolas, monospace">canapé</text>
+<text x="258.5" y="212.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5A99">Mon étiquette</text>
+<text x="258.5" y="230.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">je suis</text>
+<text x="258.5" y="246.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">un meuble</text>
+<text x="258.5" y="274.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5A99">Mon contenu</text>
+<text x="258.5" y="292.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">on est sans doute</text>
+<text x="258.5" y="308.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">dans une maison</text>
+<line x1="197.0" y1="322.0" x2="320.0" y2="322.0" stroke="#E8DDB0" stroke-width="1"/>
+<text x="258.5" y="341.0" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">score 1,4</text>
+<text x="258.5" y="359.0" text-anchor="middle" font-size="14" font-weight="700" fill="#B35F1E">20 %</text>
+<line x1="390.5" y1="112.0" x2="421.5" y2="148.0" stroke="#D9772B" stroke-width="3" marker-end="url(#o)"/>
+<rect x="346" y="152" width="151" height="216" rx="4" fill="#FFFBEA" stroke="#D9772B" stroke-width="2"/>
+<rect x="396.5" y="166" width="50" height="26" fill="#F8C1BE"/><text x="421.5" y="184.0" text-anchor="middle" font-size="15" font-weight="400" fill="#141413" font-family="ui-monospace, Menlo, Consolas, monospace">dort</text>
+<text x="421.5" y="212.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5A99">Mon étiquette</text>
+<text x="421.5" y="230.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">je dis ce que</text>
+<text x="421.5" y="246.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">fait quelqu'un</text>
+<text x="421.5" y="274.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5A99">Mon contenu</text>
+<text x="421.5" y="292.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">il s'agit</text>
+<text x="421.5" y="308.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">d'un être vivant</text>
+<line x1="360.0" y1="322.0" x2="483.0" y2="322.0" stroke="#E8DDB0" stroke-width="1"/>
+<text x="421.5" y="341.0" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">score 2,1</text>
+<text x="421.5" y="359.0" text-anchor="middle" font-size="14" font-weight="700" fill="#B35F1E">40 %</text>
+<line x1="491.6" y1="112.0" x2="584.5" y2="148.0" stroke="#C9A98F" stroke-width="1.5" marker-end="url(#g)"/>
+<rect x="509" y="152" width="151" height="216" rx="4" fill="#FFFBEA" stroke="#E8DDB0" stroke-width="1"/>
+<rect x="559.5" y="166" width="50" height="26" fill="#D5C8F5"/><text x="584.5" y="184.0" text-anchor="middle" font-size="15" font-weight="400" fill="#141413" font-family="ui-monospace, Menlo, Consolas, monospace">chat</text>
+<text x="584.5" y="212.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5A99">Mon étiquette</text>
+<text x="584.5" y="230.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">je suis le mot</text>
+<text x="584.5" y="246.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">à préciser</text>
+<text x="584.5" y="274.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2D5A99">Mon contenu</text>
+<text x="584.5" y="292.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">animal</text>
+<text x="584.5" y="308.0" text-anchor="middle" font-size="12" font-weight="400" fill="#141413">ou discussion</text>
+<line x1="523.0" y1="322.0" x2="646.0" y2="322.0" stroke="#E8DDB0" stroke-width="1"/>
+<text x="584.5" y="341.0" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">score 1,4</text>
+<text x="584.5" y="359.0" text-anchor="middle" font-size="14" font-weight="700" fill="#B35F1E">20 %</text>
+<text x="340.0" y="392.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">Analogie : dans le modèle, question, étiquettes et contenus sont des vecteurs, pas des phrases.</text>
+<text x="340.0" y="408.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">Scores inventés. Les deux « le » ne sont pas montrés : ils se partagent les 15 % restants.</text>
+</svg>

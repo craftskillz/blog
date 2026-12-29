@@ -34,11 +34,8 @@
   <line x1="172" y1="140" x2="268" y2="140"/>
   <line x1="172" y1="140" x2="268" y2="220"/>
   <line x1="172" y1="140" x2="268" y2="300"/>
-  <line x1="172" y1="220" x2="268" y2="140"/>
   <line x1="172" y1="220" x2="268" y2="220"/>
   <line x1="172" y1="220" x2="268" y2="300"/>
-  <line x1="172" y1="300" x2="268" y2="140"/>
-  <line x1="172" y1="300" x2="268" y2="220"/>
   <line x1="172" y1="300" x2="268" y2="300"/>
 </g>
 
@@ -102,8 +99,8 @@
 <line x1="612" y1="300" x2="650" y2="300" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#arrow)"/>
 
 <!-- Légendes sous les blocs -->
-<text x="220" y="356" text-anchor="middle" font-size="11" fill="#2F7A4D">les mots échangent</text>
-<text x="220" y="371" text-anchor="middle" font-size="11" fill="#2F7A4D">de l'information</text>
+<text x="220" y="356" text-anchor="middle" font-size="11" fill="#2F7A4D">chaque mot regarde</text>
+<text x="220" y="371" text-anchor="middle" font-size="11" fill="#2F7A4D">ceux qui le précèdent</text>
 <text x="515" y="356" text-anchor="middle" font-size="11" fill="#B35F1E">les mêmes neurones, les mêmes poids,</text>
 <text x="515" y="371" text-anchor="middle" font-size="11" fill="#B35F1E">un passage par mot, sans échange</text>
 

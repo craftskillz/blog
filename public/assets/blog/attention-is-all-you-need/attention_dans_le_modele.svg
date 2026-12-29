@@ -1,0 +1,14 @@
+<svg width="100%" viewBox="0 0 680 208" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#8A8880"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#3B6FB6"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#D9772B"/></marker></defs>
+<rect x="0" y="0" width="680" height="208" fill="#FFFFFF"/>
+<rect x="20" y="66" width="124" height="76" rx="8" fill="#F7F6F2" stroke="#E2E0D8" stroke-width="1.5"/><text x="82.0" y="101.0" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">La table</text><text x="82.0" y="119.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">un vecteur par token</text>
+<rect x="176" y="24" width="342" height="160" rx="10" fill="#FFFFFF" stroke="#C9C7BF" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="192" y="66" width="146" height="76" rx="8" fill="#FBEFE6" stroke="#D9772B" stroke-width="1.5"/><text x="265.0" y="101.0" text-anchor="middle" font-size="13" font-weight="700" fill="#B35F1E">L'attention</text><text x="265.0" y="119.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">les tokens échangent</text>
+<rect x="366" y="66" width="138" height="76" rx="8" fill="#F7F6F2" stroke="#E2E0D8" stroke-width="1.5"/><text x="435.0" y="101.0" text-anchor="middle" font-size="13" font-weight="700" fill="#141413">Les neurones</text><text x="435.0" y="119.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">chacun pour soi</text>
+<rect x="544" y="66" width="124" height="76" rx="8" fill="#E6EEF8" stroke="#3B6FB6" stroke-width="1.5"/><text x="606.0" y="101.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2D5A99">Dernier vecteur</text><text x="606.0" y="119.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">le token suivant</text>
+<text x="347.0" y="48.0" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">une couche</text>
+<text x="347.0" y="170.0" text-anchor="middle" font-size="12" font-weight="600" fill="#5F5E59">répétée 28 fois dans Qwen3-0.6B, 96 fois dans GPT-3</text>
+<line x1="144.0" y1="104.0" x2="190.0" y2="104.0" stroke="#5F5E59" stroke-width="1.8" marker-end="url(#g)"/>
+<line x1="338.0" y1="104.0" x2="364.0" y2="104.0" stroke="#5F5E59" stroke-width="1.8" marker-end="url(#g)"/>
+<line x1="504.0" y1="104.0" x2="542.0" y2="104.0" stroke="#5F5E59" stroke-width="1.8" marker-end="url(#g)"/>
+</svg>

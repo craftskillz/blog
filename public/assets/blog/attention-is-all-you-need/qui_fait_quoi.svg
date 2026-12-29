@@ -1,0 +1,22 @@
+<svg width="100%" viewBox="0 0 680 256" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#8A8880"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#3B6FB6"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#D9772B"/></marker></defs>
+<rect x="0" y="0" width="680" height="256" fill="#FFFFFF"/>
+<rect x="20" y="16" width="640" height="224" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<rect x="88.0" y="188" width="18.0" height="26" fill="#D5C8F5"/><text x="88.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="18.0" lengthAdjust="spacingAndGlyphs">Le</text>
+<rect x="106.0" y="188" width="45.0" height="26" fill="#C4EBCB"/><text x="115.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="36.0" lengthAdjust="spacingAndGlyphs">chat</text>
+<rect x="151.0" y="188" width="36.0" height="26" fill="#FBDD9B"/><text x="160.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="27.0" lengthAdjust="spacingAndGlyphs">que</text>
+<rect x="187.0" y="188" width="27.0" height="26" fill="#F8C1BE"/><text x="196.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="18.0" lengthAdjust="spacingAndGlyphs">la</text>
+<rect x="214.0" y="188" width="63.0" height="26" fill="#B5DDF3"/><text x="223.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="54.0" lengthAdjust="spacingAndGlyphs">souris</text>
+<rect x="277.0" y="188" width="36.0" height="26" fill="#D5C8F5"/><text x="286.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="27.0" lengthAdjust="spacingAndGlyphs">que</text>
+<rect x="313.0" y="188" width="27.0" height="26" fill="#C4EBCB"/><text x="322.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="18.0" lengthAdjust="spacingAndGlyphs">le</text>
+<rect x="340.0" y="188" width="54.0" height="26" fill="#FBDD9B"/><text x="349.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="45.0" lengthAdjust="spacingAndGlyphs">chien</text>
+<rect x="394.0" y="188" width="81.0" height="26" fill="#F8C1BE"/><text x="403.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="72.0" lengthAdjust="spacingAndGlyphs">poursuit</text>
+<rect x="475.0" y="188" width="72.0" height="26" fill="#B5DDF3"/><text x="484.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="63.0" lengthAdjust="spacingAndGlyphs">regarde</text>
+<rect x="547.0" y="188" width="45.0" height="26" fill="#D5C8F5"/><text x="556.0" y="206" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" fill="#141413" textLength="36.0" lengthAdjust="spacingAndGlyphs">dort</text>
+<path d="M574.0 182 C574.0 0 133.0 0 133.0 182" fill="none" stroke="#D9772B" stroke-width="3" marker-end="url(#o)"/>
+<path d="M515.5 182 C515.5 78 250.0 78 250.0 182" fill="none" stroke="#3B6FB6" stroke-width="2" marker-end="url(#b)"/>
+<path d="M439.0 182 C439.0 142 371.5 142 371.5 182" fill="none" stroke="#3B6FB6" stroke-width="2" marker-end="url(#b)"/>
+<text x="353.5" y="39.0" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">qui dort ?</text>
+<text x="382.8" y="98.0" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">qui regarde ?</text>
+<text x="405.2" y="146.0" text-anchor="middle" font-size="12" font-weight="600" fill="#2D5A99">qui poursuit ?</text>
+</svg>

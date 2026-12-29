@@ -1,6 +1,6 @@
 ---
 **date:** 2026-12-29
-**status:** Embeddings article in `_posts/`, not committed; voice script written
+**status:** Attention article rewritten in `_posts/`, not committed; voice script to write
 **description:** Shared resume point between AI assistants to track the current task, its status, the files touched, the verifications, and the next action.
 **tags:** worklog, handoff, progress, resume, ai-agents
 ---
@@ -11,7 +11,7 @@ This document is the shared resume point between AI assistants. Every agent must
 
 ## Current status
 
-Conventions of the LLM series written. First article, on the tokenizer: published on 2026-12-28, with its video. Second article, on embeddings: approved by the author, moved to `_posts/from-tokens-to-vectors.md`, not yet committed or pushed.
+Conventions of the LLM series written. First article, on the tokenizer: published on 2026-12-28, with its video. Second article, on embeddings: approved by the author, committed (`02e0fdc`), voice script written. Third article, on attention: rewrite of "Attention is all you need", approved by the author, in `_posts/`, not yet committed or pushed.
 
 ## Current task
 
@@ -19,6 +19,10 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 ## Last action performed
 
+- 2026-12-29: inline editor, Shift+Enter inserts `<br>` in paragraphs, twice starts a new paragraph (11 browser checks). Code blocks of the articles now have a style; a `text` block wraps its lines.
+- 2026-12-29: attention article moved to `_posts/` (replaces the old version), preview link and its exclude line removed, six old diagrams deleted.
+- 2026-12-29: `_drafts/attention-is-all-you-need.md` written at the author's request, from the published article and the author's notes, with 6 new SVG diagrams. Same slug as the published article. Measurements on Qwen3-0.6B. Dropped from the published version (still in git, `02e0fdc`): the "under the hood" introduction, training and weights, king/queen directions, choosing the next word, the *Chain of Thought* announcement.
+- In a generative LLM a token only sees the previous ones. "Un neurone, plusieurs concepts" (text and `chaque_mot_devant_tous_les_neurones.svg`) corrected with the author's OK; its *Chain of Thought* sentence now says "dans un prochain article". It links to the attention article for the explanation: publish both together. Its video still has the error (pinned comment suggested).
 - 2026-12-29: draft `_drafts/from-tokens-to-vectors.md` written from the author's outline, with 6 SVG diagrams. Similarities were measured on the published embedding tables of GPT-2 (768 dimensions) and Qwen3-0.6B; cited sources were consulted. The conclusion names no next article. Preview link in `_posts/` and its line in `.git/info/exclude` removed on publication.
 - 2026-12-28: the author reworked the draft up to "Tout cela se passe à chaque message". After a review, four points applied at the author's request: tokens "porteurs de sens" (not "concepts"), softened remark on developers and code, added reason why a token is not a word (size of the list, unknown words), `vous_chatbot_llm.svg` and `aller_retour_mots_nombres.svg` redrawn with the `o200k_base` split. Typos corrected, and the question "pourquoi un token n'est-il pas un mot" now starts from the diagram. Repetitions around BPE removed, and "vocabulaire" no longer used before its definition. Cover delivered by the author and resized to `cover.jpg`.
 - Dev-only inline editor added to the articles (ADR of 2026-12-22). The author now edits the draft in the page: read it again before any change.
@@ -28,6 +32,8 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 - Previous task finished: "Un neurone, plusieurs concepts" and the new covers are committed and pushed (`2a41bfa`).
 
 ## Next recommended action
+
+The author commits and pushes the attention article, together with the correction of "Un neurone, plusieurs concepts". Write its voice script.
 
 The author commits and pushes the article, then records the voice from `Script voix.md` (video studio, folder `4 My Videos/2026-12-29 Des tokens aux vecteurs/`). Once online: check the live page, tick the topic in `ROADMAP.md`, write its WORKLOG record, add the video link to the article.
 

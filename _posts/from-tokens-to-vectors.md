@@ -131,7 +131,7 @@ Un embedding est une série de nombres associée à un token, que l'on peut voir
 
 Personne ne range ces flèches à la main. Elles partent du hasard, et c'est en apprenant à prédire la suite des textes que le modèle les met en ordre.
 
-Mais cette table ne connaît que des tokens isolés, hors de toute phrase. Pour que _chat_ devienne le chat qui dort sur le canapé, il faut que les mots se regardent entre eux : c'est le rôle de l'attention, dont je vous parlais dans [Attention is all you need](/posts/attention-is-all-you-need).
+Mais cette table ne connaît que des tokens isolés, hors de toute phrase. Pour que _chat_ devienne le chat qui dort sur le canapé, il faut que les mots se regardent entre eux : c'est le rôle de l'attention, que je vous explique dans [Attention is all you need](/posts/attention-is-all-you-need).
 
 [^1]: [Neural Networks for Machine Learning, cours 2c](https://www.cs.toronto.edu/~hinton/coursera/lecture2/lec2.pdf) : Hinton y écrit, « _To deal with hyper-planes in a 14-dimensional space, visualize a 3-D space and say “fourteen” to yourself very loudly. Everyone does it._ » (traduction libre). Un hyperplan est l'équivalent d'un plan dans un espace de plus de trois dimensions.
 

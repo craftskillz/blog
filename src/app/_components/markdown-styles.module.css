@@ -9,6 +9,18 @@
   @apply my-6;
 }
 
+.markdown ul {
+  @apply list-disc pl-6;
+}
+
+.markdown ol {
+  @apply list-decimal pl-6;
+}
+
+.markdown li {
+  @apply my-1;
+}
+
 .markdown h2 {
   @apply text-3xl mt-12 mb-4 leading-snug;
 }
@@ -23,6 +35,19 @@
 
 .markdown code {
   @apply bg-gray-200 text-gray-800 font-mono px-1.5 py-0.5 rounded;
+}
+
+.markdown pre {
+  @apply my-6 p-5 bg-gray-100 border border-gray-300 rounded-lg overflow-x-auto text-sm leading-relaxed;
+}
+
+.markdown pre code {
+  @apply bg-transparent p-0 rounded-none;
+}
+
+/* ```text blocks hold prose: wrap it instead of scrolling */
+.markdown pre code:global(.language-text) {
+  @apply whitespace-pre-wrap;
 }
 
 .markdown a:not([data-footnote-ref]):not([data-footnote-backref]) {
