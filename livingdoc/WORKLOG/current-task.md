@@ -19,6 +19,7 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 ## Last action performed
 
+- 2026-12-29: video card under the date of an article (`video` in the frontmatter, `video-card.tsx`), on the three articles whose video is public: tokenizer, embeddings, one neuron. Still to add to the attention article once its video is online.
 - 2026-12-29: inline editor, Shift+Enter inserts `<br>` in paragraphs, twice starts a new paragraph (11 browser checks). Code blocks of the articles now have a style; a `text` block wraps its lines.
 - 2026-12-29: attention article moved to `_posts/` (replaces the old version), preview link and its exclude line removed, six old diagrams deleted.
 - 2026-12-29: `_drafts/attention-is-all-you-need.md` written at the author's request, from the published article and the author's notes, with 6 new SVG diagrams. Same slug as the published article. Measurements on Qwen3-0.6B. Dropped from the published version (still in git, `02e0fdc`): the "under the hood" introduction, training and weights, king/queen directions, choosing the next word, the *Chain of Thought* announcement.
@@ -35,7 +36,7 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 The author records the voice from `Script voix.md` (video studio, folder `4 My Videos/2026-12-29 Attention is all you need/`).
 
-The author commits and pushes the article, then records the voice from `Script voix.md` (video studio, folder `4 My Videos/2026-12-29 Des tokens aux vecteurs/`). Once online: check the live page, tick the topic in `ROADMAP.md`, write its WORKLOG record, add the video link to the article.
+The author commits and pushes the article, then records the voice from `Script voix.md` (video studio, folder `4 My Videos/2026-12-29 Des tokens aux vecteurs/`). Once online: check the live page, tick the topic in `ROADMAP.md`, write its WORKLOG record.
 
 ## Files or areas concerned
 

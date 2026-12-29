@@ -7,6 +7,9 @@ author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:
   url: "/assets/blog/from-tokens-to-vectors/cover.jpg"
+video:
+  url: "https://youtu.be/vnavKbiWkxw"
+  thumbnail: "/assets/blog/from-tokens-to-vectors/video.jpg"
 ---
 
 Dans l'article précédent, [Des mots aux tokens](/posts/from-words-to-tokens), nous avons vu que les mots que nous envoyons à un LLM sont découpés en tokens par un petit programme, le tokenizer. Chaque token reçoit un identifiant, puis une série de nombres. <br>
