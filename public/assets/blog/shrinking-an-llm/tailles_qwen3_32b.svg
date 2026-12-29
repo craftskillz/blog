@@ -1,0 +1,23 @@
+<svg width="100%" viewBox="0 0 680 276" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#5F5E59"/></marker></defs>
+<rect x="0" y="0" width="680" height="276" fill="#FFFFFF"/>
+<text x="277.4" y="24" text-anchor="middle" font-size="12" font-weight="600" fill="#B35F1E">mémoire d’un ordinateur de 32 Go</text>
+<text x="156" y="59" text-anchor="end" font-size="13" font-weight="700" fill="#141413">32 bits</text>
+<text x="156" y="74" text-anchor="end" font-size="11" font-weight="400" fill="#5F5E59">FP32</text>
+<rect x="170" y="44" width="440.0" height="34" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="620.0" y="66" text-anchor="start" font-size="13" font-weight="700" fill="#2D5A99">131 Go</text>
+<text x="156" y="107" text-anchor="end" font-size="13" font-weight="700" fill="#141413">16 bits</text>
+<text x="156" y="122" text-anchor="end" font-size="11" font-weight="400" fill="#5F5E59">BF16</text>
+<rect x="170" y="92" width="220.0" height="34" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="400.0" y="114" text-anchor="start" font-size="13" font-weight="700" fill="#2D5A99">65,5 Go</text>
+<text x="156" y="155" text-anchor="end" font-size="13" font-weight="700" fill="#141413">8 bits</text>
+<text x="156" y="170" text-anchor="end" font-size="11" font-weight="400" fill="#5F5E59">Q8_0</text>
+<rect x="170" y="140" width="116.9" height="34" rx="6" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="296.9" y="162" text-anchor="start" font-size="13" font-weight="700" fill="#2D5A99">34,8 Go</text>
+<text x="156" y="203" text-anchor="end" font-size="13" font-weight="700" fill="#141413">4 bits</text>
+<text x="156" y="218" text-anchor="end" font-size="11" font-weight="400" fill="#5F5E59">Q4_K_M</text>
+<rect x="170" y="188" width="66.3" height="34" rx="6" fill="#BBD0EC" stroke="#3B6FB6"/>
+<text x="203.2" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#2D5A99">19,8 Go</text>
+<line x1="277.4" y1="32" x2="277.4" y2="236" stroke="#D9772B" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="340" y="262" text-anchor="middle" font-size="11" font-weight="400" fill="#5F5E59">Qwen3-32B, 32,8 milliards de poids. Tailles des fichiers publiés, sauf en 32 bits : 4 octets par poids.</text>
+</svg>

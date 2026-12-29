@@ -1,6 +1,6 @@
 ---
-**date:** 2026-12-29
-**status:** Attention article rewritten and committed (`ac47844`); video online
+**date:** 2026-12-30
+**status:** Quantization article approved by the author and committed; to be pushed
 **description:** Shared resume point between AI assistants to track the current task, its status, the files touched, the verifications, and the next action.
 **tags:** worklog, handoff, progress, resume, ai-agents
 ---
@@ -19,6 +19,8 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 ## Last action performed
 
+- 2026-12-30: tables of the articles now have a style (`markdown-styles.module.css`); animated links wrap between words (`rainbow-link.tsx`), long source titles no longer widen the page on mobile. Checked at 390 px on every page, `npm run build` succeeds on a copy.
+- 2026-12-30: draft `_drafts/shrinking-an-llm.md` (quantization, running an LLM locally) written at the author's request, with 5 SVG diagrams. Angle chosen by the author: lighter models that run at home first, FP32 and BF16 as the explanation. File sizes read on Hugging Face; effect of rounding measured on GPT-2 (own NumPy implementation); cited sources consulted. FP32 section expanded at the author's request (sign, bias of 127, hidden 1, division by 2²³). Moved to `_posts/`, preview link and exclude line removed.
 - 2026-12-29: video card under the date of an article (`video` in the frontmatter, `video-card.tsx`), on the four articles that have a video: tokenizer, embeddings, attention, one neuron.
 - 2026-12-29: inline editor, Shift+Enter inserts `<br>` in paragraphs, twice starts a new paragraph (11 browser checks). Code blocks of the articles now have a style; a `text` block wraps its lines.
 - 2026-12-29: attention article moved to `_posts/` (replaces the old version), preview link and its exclude line removed, six old diagrams deleted.
@@ -34,10 +36,13 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 ## Next recommended action
 
+Quantization article: the author pushes, then write the voice script. No next article is announced in it.
+
 The embeddings and attention articles and their videos are online. Topics ticked in `ROADMAP.md`, WORKLOG records written. After the push, check on the live site that the four articles link to their new videos (all four were uploaded again on 2026-12-29). The author chooses the next topic.
 
 ## Files or areas concerned
 
+- `_posts/shrinking-an-llm.md`, `public/assets/blog/shrinking-an-llm/`
 - `_posts/from-tokens-to-vectors.md`, `public/assets/blog/from-tokens-to-vectors/`
 - Inline editor: `next.config.mjs`, `src/app/api/dev/blocks/route.dev.ts`, `src/app/_components/dev/inline-editor.tsx`, `src/lib/markdownToHtml.ts`, `src/app/_components/post-body.tsx`, `src/app/posts/[slug]/page.tsx`
 - `_posts/from-words-to-tokens.md`, `public/assets/blog/from-words-to-tokens/`
