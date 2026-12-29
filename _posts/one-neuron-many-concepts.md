@@ -8,7 +8,7 @@ author:
 ogImage:
   url: "/assets/blog/one-neuron-many-concepts/cover-v2.jpg"
 video:
-  url: "https://youtu.be/KUo0Y1tNTD8"
+  url: "https://youtu.be/fmC8TvnUjmg"
   thumbnail: "/assets/blog/one-neuron-many-concepts/video.jpg"
 ---
 

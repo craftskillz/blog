@@ -27,12 +27,11 @@ Topic of the series listed in [ROADMAP.md](ROADMAP.md). The new version replaces
 ## Verifications
 
 - `check_article.py` without error, `npm run build` succeeds, the nine cited links answered before publication.
-- Live site: the page, its images and its sharing metadata answer.
+- Live site: the page, its images, its sharing metadata and its video link answer.
 
 ## Follow-ups
 
-- Check the video card on the live site after the next push.
-- The video of "Un neurone, plusieurs concepts" still has the error corrected in its article: pinned comment suggested to the author.
+- None. The author made a corrected video of "Un neurone, plusieurs concepts" (https://youtu.be/fmC8TvnUjmg), which replaces the first one.
 
 ## Related documents
 
