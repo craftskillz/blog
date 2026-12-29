@@ -8,7 +8,7 @@ author:
 ogImage:
   url: "/assets/blog/from-words-to-tokens/cover.jpg"
 video:
-  url: "https://youtu.be/gt9R4bBsNoQ"
+  url: "https://youtu.be/QyocxqUJRAQ"
   thumbnail: "/assets/blog/from-words-to-tokens/video.jpg"
 ---
 

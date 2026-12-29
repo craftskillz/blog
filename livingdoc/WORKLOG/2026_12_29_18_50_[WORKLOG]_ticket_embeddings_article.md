@@ -14,7 +14,7 @@ Second topic of the series listed in [ROADMAP.md](ROADMAP.md).
 ## Realization
 
 - Article: https://www.craftskillz.com/posts/from-tokens-to-vectors (commit `02e0fdc`).
-- Video: https://youtu.be/vnavKbiWkxw, linked by the video card under the date (commit `176052c`).
+- Video: https://youtu.be/xCe11dSXkFQ, linked by the video card under the date (commit `176052c`).
 - Six diagrams and a cover in `public/assets/blog/from-tokens-to-vectors/`.
 
 ## Choices made

@@ -14,7 +14,7 @@ Topic of the series listed in [ROADMAP.md](ROADMAP.md). The new version replaces
 ## Realization
 
 - Article: https://www.craftskillz.com/posts/attention-is-all-you-need (commit `ac47844`).
-- Video: https://youtu.be/mEloKhEydLQ, linked by the video card under the date.
+- Video: https://youtu.be/oCwmCec63e4, linked by the video card under the date.
 - Eight diagrams, an illustration and a cover in `public/assets/blog/attention-is-all-you-need/`.
 - "Un neurone, plusieurs concepts" (text and one diagram) corrected in the same commit: a token only sees itself and the previous ones.
 
@@ -31,7 +31,7 @@ Topic of the series listed in [ROADMAP.md](ROADMAP.md). The new version replaces
 
 ## Follow-ups
 
-- None. The author made a corrected video of "Un neurone, plusieurs concepts" (https://youtu.be/fmC8TvnUjmg), which replaces the first one.
+- None. The author made a corrected video of "Un neurone, plusieurs concepts" (https://youtu.be/9ryJZnSh7uk), which replaces the first one.
 
 ## Related documents
 

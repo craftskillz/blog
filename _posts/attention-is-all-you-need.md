@@ -8,7 +8,7 @@ author:
 ogImage:
   url: "/assets/blog/attention-is-all-you-need/cover-v2.jpg"
 video:
-  url: "https://youtu.be/mEloKhEydLQ"
+  url: "https://youtu.be/oCwmCec63e4"
   thumbnail: "/assets/blog/attention-is-all-you-need/video.jpg"
 ---
 

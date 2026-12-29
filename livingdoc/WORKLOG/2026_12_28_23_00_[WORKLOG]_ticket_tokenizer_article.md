@@ -14,7 +14,7 @@ First topic of the series listed in [ROADMAP.md](ROADMAP.md).
 ## Realization
 
 - Article: https://www.craftskillz.com/posts/from-words-to-tokens (commit `6e9f4ff`).
-- Video: https://youtu.be/gt9R4bBsNoQ, linked at the end of the article's introduction.
+- Video: https://youtu.be/QyocxqUJRAQ, linked at the end of the article's introduction.
 - Eight diagrams and a cover in `public/assets/blog/from-words-to-tokens/`.
 
 ## Choices made
