@@ -1,0 +1,25 @@
+<svg width="100%" viewBox="0 0 680 264" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#8A8880"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#3B6FB6"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#D9772B"/></marker></defs>
+<rect x="0" y="0" width="680" height="264" fill="#FFFFFF"/>
+<rect x="20" y="16" width="640" height="232" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="36.0" y="51.0" text-anchor="start" font-size="13" font-weight="600" fill="#141413">GPT-2 (petit)</text>
+<text x="160.0" y="51.0" text-anchor="middle" font-size="12" font-weight="400" fill="#5F5E59">2019</text>
+<rect x="196" y="34" width="23.1" height="25" rx="4" fill="#3B6FB6"/>
+<text x="229.1" y="51.0" text-anchor="start" font-size="13" font-weight="700" fill="#2D5A99">768</text>
+<text x="36.0" y="92.0" text-anchor="start" font-size="13" font-weight="600" fill="#141413">gpt-oss-120b</text>
+<text x="160.0" y="92.0" text-anchor="middle" font-size="12" font-weight="400" fill="#5F5E59">2025</text>
+<rect x="196" y="75" width="86.7" height="25" rx="4" fill="#3B6FB6"/>
+<text x="292.7" y="92.0" text-anchor="start" font-size="13" font-weight="700" fill="#2D5A99">2 880</text>
+<text x="36.0" y="133.0" text-anchor="start" font-size="13" font-weight="600" fill="#141413">Mistral Nemo</text>
+<text x="160.0" y="133.0" text-anchor="middle" font-size="12" font-weight="400" fill="#5F5E59">2024</text>
+<rect x="196" y="116" width="154.2" height="25" rx="4" fill="#3B6FB6"/>
+<text x="360.2" y="133.0" text-anchor="start" font-size="13" font-weight="700" fill="#2D5A99">5 120</text>
+<text x="36.0" y="174.0" text-anchor="start" font-size="13" font-weight="600" fill="#141413">DeepSeek-V3</text>
+<text x="160.0" y="174.0" text-anchor="middle" font-size="12" font-weight="400" fill="#5F5E59">2024</text>
+<rect x="196" y="157" width="215.8" height="25" rx="4" fill="#3B6FB6"/>
+<text x="421.8" y="174.0" text-anchor="start" font-size="13" font-weight="700" fill="#2D5A99">7 168</text>
+<text x="36.0" y="215.0" text-anchor="start" font-size="13" font-weight="600" fill="#141413">GPT-3</text>
+<text x="160.0" y="215.0" text-anchor="middle" font-size="12" font-weight="400" fill="#5F5E59">2020</text>
+<rect x="196" y="198" width="370.0" height="25" rx="4" fill="#3B6FB6"/>
+<text x="576.0" y="215.0" text-anchor="start" font-size="13" font-weight="700" fill="#2D5A99">12 288</text>
+</svg>
