@@ -16,12 +16,12 @@ Only the starting point is decided: the series begins with the tokenizer.
 ## Possible topics
 
 - [x] ~~The tokenizer: from text to tokens~~
-- [ ] Embeddings: from tokens to vectors
+- [x] ~~Embeddings: from tokens to vectors~~
 - [ ] The neuron: a simple calculation
 - [ ] Training: how the weights are adjusted
-- [ ] Attention: how words exchange context
+- [x] ~~Attention: how words exchange context~~
 - [ ] Choosing the next word: probabilities and temperature
-- [ ] *Chain of Thought* (already announced at the end of "Attention is all you need" and "Un neurone, plusieurs concepts")
+- [ ] *Chain of Thought* (already announced at the end of "Un neurone, plusieurs concepts")
 
 ## Existing material for the first articles
 

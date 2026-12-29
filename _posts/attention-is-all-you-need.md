@@ -7,6 +7,9 @@ author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:
   url: "/assets/blog/attention-is-all-you-need/cover-v2.jpg"
+video:
+  url: "https://youtu.be/mEloKhEydLQ"
+  thumbnail: "/assets/blog/attention-is-all-you-need/video.jpg"
 ---
 
 Dans l'article précédent, [Des tokens aux vecteurs](/posts/from-tokens-to-vectors), nous avons vu que chaque token reçoit un vecteur, une flèche dont la direction porte le sens. Ce vecteur est lu dans une table, et il est toujours le même, quelle que soit la phrase.

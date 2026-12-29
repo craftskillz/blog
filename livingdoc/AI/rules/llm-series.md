@@ -97,4 +97,4 @@ video:
 ## Links between articles
 
 - The introduction refers to the previous article of the series, and the conclusion opens onto the next.
-- **Never name the next article unless the author has confirmed it**: a published promise is a commitment. "Attention is all you need" and "Un neurone, plusieurs concepts" both already announce *Chain of Thought*.
+- **Never name the next article unless the author has confirmed it**: a published promise is a commitment. "Un neurone, plusieurs concepts" already announces *Chain of Thought*.

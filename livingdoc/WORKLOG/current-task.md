@@ -1,6 +1,6 @@
 ---
 **date:** 2026-12-29
-**status:** Attention article rewritten and committed (`ac47844`); voice script written, to record
+**status:** Attention article rewritten and committed (`ac47844`); video online
 **description:** Shared resume point between AI assistants to track the current task, its status, the files touched, the verifications, and the next action.
 **tags:** worklog, handoff, progress, resume, ai-agents
 ---
@@ -19,7 +19,7 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 ## Last action performed
 
-- 2026-12-29: video card under the date of an article (`video` in the frontmatter, `video-card.tsx`), on the three articles whose video is public: tokenizer, embeddings, one neuron. Still to add to the attention article once its video is online.
+- 2026-12-29: video card under the date of an article (`video` in the frontmatter, `video-card.tsx`), on the four articles that have a video: tokenizer, embeddings, attention, one neuron.
 - 2026-12-29: inline editor, Shift+Enter inserts `<br>` in paragraphs, twice starts a new paragraph (11 browser checks). Code blocks of the articles now have a style; a `text` block wraps its lines.
 - 2026-12-29: attention article moved to `_posts/` (replaces the old version), preview link and its exclude line removed, six old diagrams deleted.
 - 2026-12-29: `_drafts/attention-is-all-you-need.md` written at the author's request, from the published article and the author's notes, with 6 new SVG diagrams. Same slug as the published article. Measurements on Qwen3-0.6B. Dropped from the published version (still in git, `02e0fdc`): the "under the hood" introduction, training and weights, king/queen directions, choosing the next word, the *Chain of Thought* announcement.
@@ -34,9 +34,7 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 ## Next recommended action
 
-The author records the voice from `Script voix.md` (video studio, folder `4 My Videos/2026-12-29 Attention is all you need/`).
-
-The author commits and pushes the article, then records the voice from `Script voix.md` (video studio, folder `4 My Videos/2026-12-29 Des tokens aux vecteurs/`). Once online: check the live page, tick the topic in `ROADMAP.md`, write its WORKLOG record.
+The embeddings and attention articles and their videos are online. Topics ticked in `ROADMAP.md`, WORKLOG records written. After the push, check the video card of the attention article on the live site. The author chooses the next topic.
 
 ## Files or areas concerned
 
