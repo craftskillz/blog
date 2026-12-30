@@ -1,6 +1,6 @@
 ---
 **date:** 2026-12-30
-**status:** Quantization article and its video online; video card to be pushed
+**status:** Quantization article and its video online; last commit to be pushed
 **description:** Shared resume point between AI assistants to track the current task, its status, the files touched, the verifications, and the next action.
 **tags:** worklog, handoff, progress, resume, ai-agents
 ---
@@ -19,6 +19,7 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 ## Last action performed
 
+- 2026-12-30: quantization article, section "Choisir sa version": where to find quantized versions on Hugging Face (*Model tree*), and a warning about versions published by third parties (note 10; the former note 10 becomes 11). Rendering checked in the page. The video does not mention either.
 - 2026-12-30: video of the quantization article online (https://youtu.be/qiWTll1VCV8), card added to the article.
 - 2026-12-30: voice script of the quantization article written, `4 My Videos/2026-12-30 Faire tenir un LLM sur son ordinateur/Script voix.md` (9 chapters). To be reread and recorded by the author.
 - 2026-12-30: tables of the articles now have a style (`markdown-styles.module.css`); animated links wrap between words (`rainbow-link.tsx`), long source titles no longer widen the page on mobile. Checked at 390 px on every page, `npm run build` succeeds on a copy.
@@ -38,7 +39,7 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 ## Next recommended action
 
-Quantization article: the author pushes the video card, then chooses the next topic. No next article is announced in it.
+Quantization article: the author pushes the last commit, then chooses the next topic. No next article is announced in it.
 
 The embeddings and attention articles and their videos are online. Topics ticked in `ROADMAP.md`, WORKLOG records written. After the push, check on the live site that the four articles link to their new videos (all four were uploaded again on 2026-12-29). The author chooses the next topic.
 

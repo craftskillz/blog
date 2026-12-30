@@ -189,6 +189,13 @@ Chaque résultat additionne des centaines ou des milliers de produits, et les pe
 
 ## Choisir sa version
 
+La plupart des modèles ouverts se téléchargent sur Hugging Face, mais leurs versions quantizées sont faciles à manquer : elles sont souvent publiées à part, par l'éditeur ou par d'autres utilisateurs.<br>
+Pour les trouver, ouvrez la page du modèle d'origine, repérez l'encadré *Model tree*, puis cliquez sur *Quantizations*.<br>
+Pour <a href="https://huggingface.co/Qwen/Qwen3-32B" target="_blank">Qwen3-32B</a>, il y en a plus de 200 fin 2026 !
+
+> [!WARNING]
+> N'importe qui peut publier une version quantizée, y compris une version piégée. Préférez celle de l'éditeur du modèle, ou à défaut celle d'un compte reconnu, et choisissez un fichier GGUF ou safetensors : contrairement à d'autres formats, ils ne sont pas conçus pour exécuter du code [^10].
+
 Vous savez maintenant lire les noms étranges des fichiers à télécharger.<br>
 Dans `Qwen3-32B-Q4_K_M.gguf`, `32B` annonce 32 milliards de poids (*billion*, en anglais), et `Q4` une quantization à 4 bits environ.<br>
 Le reste désigne la variante de la méthode.
@@ -199,7 +206,7 @@ Le reste désigne la variante de la méthode.
 Si vous avez de la place pour du 8 bits, prenez-le : vous serez plus près de l'original.<br>
 Sinon, le 4 bits est un bon compromis.<br>
 Une étude portant sur de nombreux modèles conclut même qu'à taille de fichier égale, mieux vaut presque toujours un grand modèle en 4 bits qu'un modèle deux fois plus petit en 8 bits.<br>
-En dessous de 4 bits, l'avantage s'inverse [^10].
+En dessous de 4 bits, l'avantage s'inverse [^11].
 
 ## Ce qu'il faut en retenir
 
@@ -232,4 +239,6 @@ Et sur votre ordinateur, avec sa mémoire à lui, quel est le plus grand modèle
 
 [^9]: [GPTQ](https://arxiv.org/abs/2210.17323) : Frantar et al. (2022), table 3. Sur OPT-175B, la perplexité, qui mesure la difficulté du modèle à prédire un texte (plus elle est basse, mieux c'est), passe de 8,34 en 16 bits à 8,37 en 4 bits.
 
-[^10]: [The case for 4-bit precision](https://arxiv.org/abs/2212.09720) : Dettmers et Zettlemoyer (2022), sur des modèles de 19 millions à 176 milliards de paramètres.
+[^10]: [Pickle Scanning](https://huggingface.co/docs/hub/security-pickle) : Hugging Face explique que le format pickle, longtemps utilisé par défaut pour les modèles PyTorch, peut exécuter du code dès le chargement. Un GGUF n'est pas sans risque pour autant : en 2024, une faille de `llama-cpp-python` permettait à un fichier piégé d'exécuter du code ([CVE-2024-34359](https://nvd.nist.gov/vuln/detail/CVE-2024-34359)). Gardez donc vos outils à jour.
+
+[^11]: [The case for 4-bit precision](https://arxiv.org/abs/2212.09720) : Dettmers et Zettlemoyer (2022), sur des modèles de 19 millions à 176 milliards de paramètres.
