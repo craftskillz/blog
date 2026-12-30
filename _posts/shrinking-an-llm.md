@@ -7,6 +7,9 @@ author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:
   url: "/assets/blog/shrinking-an-llm/cover.jpg"
+video:
+  url: "https://youtu.be/qiWTll1VCV8"
+  thumbnail: "/assets/blog/shrinking-an-llm/video.jpg"
 ---
 
 Vous utilisez sans doute un LLM tous les jours, et il tourne sur les machines de quelqu'un d'autre. <br>

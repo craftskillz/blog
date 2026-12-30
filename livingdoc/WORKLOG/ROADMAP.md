@@ -20,6 +20,7 @@ Only the starting point is decided: the series begins with the tokenizer.
 - [ ] The neuron: a simple calculation
 - [ ] Training: how the weights are adjusted
 - [x] ~~Attention: how words exchange context~~
+- [x] ~~Quantization: running an LLM on one's own computer~~
 - [ ] Choosing the next word: probabilities and temperature
 - [ ] *Chain of Thought* (already announced at the end of "Un neurone, plusieurs concepts")
 
