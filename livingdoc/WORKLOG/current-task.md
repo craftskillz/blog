@@ -19,8 +19,8 @@ Prepare the series of articles that explains how LLMs work, one small concept at
 
 ## Last action performed
 
-- 2026-12-30: quantization article, section "Choisir sa version": where to find quantized versions on Hugging Face (*Model tree*), and a warning about versions published by third parties (note 10; the former note 10 becomes 11). Rendering checked in the page. The video does not mention either.
-- 2026-12-30: video of the quantization article online (https://youtu.be/qiWTll1VCV8), card added to the article.
+- 2026-12-30: quantization article, section "Choisir sa version": where to find quantized versions on Hugging Face (*Model tree*), and a warning about versions published by third parties (note 10; the former note 10 becomes 11). Rendering checked in the page. The first upload of the video did not mention either.
+- 2026-12-30: video of the quantization article online (https://youtu.be/MDJJ8iViCek), card added to the article. It replaces a first upload, now offline; same thumbnail.
 - 2026-12-30: voice script of the quantization article written, `4 My Videos/2026-12-30 Faire tenir un LLM sur son ordinateur/Script voix.md` (9 chapters). To be reread and recorded by the author.
 - 2026-12-30: tables of the articles now have a style (`markdown-styles.module.css`); animated links wrap between words (`rainbow-link.tsx`), long source titles no longer widen the page on mobile. Checked at 390 px on every page, `npm run build` succeeds on a copy.
 - 2026-12-30: draft `_drafts/shrinking-an-llm.md` (quantization, running an LLM locally) written at the author's request, with 5 SVG diagrams. Angle chosen by the author: lighter models that run at home first, FP32 and BF16 as the explanation. File sizes read on Hugging Face; effect of rounding measured on GPT-2 (own NumPy implementation); cited sources consulted. FP32 section expanded at the author's request (sign, bias of 127, hidden 1, division by 2²³). Moved to `_posts/`, preview link and exclude line removed.

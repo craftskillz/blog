@@ -8,7 +8,7 @@ author:
 ogImage:
   url: "/assets/blog/shrinking-an-llm/cover.jpg"
 video:
-  url: "https://youtu.be/qiWTll1VCV8"
+  url: "https://youtu.be/MDJJ8iViCek"
   thumbnail: "/assets/blog/shrinking-an-llm/video.jpg"
 ---
 
