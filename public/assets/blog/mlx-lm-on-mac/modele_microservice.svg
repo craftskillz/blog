@@ -1,0 +1,22 @@
+<svg width="100%" viewBox="0 0 680 184" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#5F5E59"/></marker></defs>
+<rect width="680" height="184" fill="#FFFFFF"/>
+<rect x="10" y="10" width="660" height="164" rx="12" fill="#FFFFFF" stroke="#C9C7BF" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="28" y="34" font-size="12" font-weight="600" fill="#5F5E59" text-anchor="start">Votre Mac</text>
+<rect x="28" y="48" width="130" height="32" rx="8" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="93" y="69" font-size="13" font-weight="600" fill="#2D5A99" text-anchor="middle">votre backend</text>
+<line x1="162" y1="64" x2="294" y2="88" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="28" y="88" width="130" height="32" rx="8" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="93" y="109" font-size="13" font-weight="600" fill="#2D5A99" text-anchor="middle">un script</text>
+<line x1="162" y1="104" x2="294" y2="104" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="28" y="128" width="130" height="32" rx="8" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="93" y="149" font-size="13" font-weight="600" fill="#2D5A99" text-anchor="middle">votre éditeur</text>
+<line x1="162" y1="144" x2="294" y2="120" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="228" y="58" font-size="12" font-weight="600" fill="#3D3D3A" text-anchor="middle">HTTP, JSON</text>
+<rect x="300" y="68" width="180" height="72" rx="8" fill="#F7F6F2" stroke="#5F5E59"/>
+<text x="390" y="100" font-size="14" font-weight="700" fill="#141413" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">mlx_lm.server</text>
+<text x="390" y="120" font-size="12" font-weight="400" fill="#5F5E59" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace">localhost:8080</text>
+<line x1="484" y1="104" x2="528" y2="104" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<g transform="translate(584 98) scale(1) translate(-585 -97)"><circle cx="556" cy="92" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="566" cy="74" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="585" cy="72" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="602" cy="78" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="613" cy="96" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="606" cy="116" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="586" cy="122" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="564" cy="113" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="556" cy="92" r="17" fill="#FBEFE6"/><circle cx="566" cy="74" r="16" fill="#FBEFE6"/><circle cx="585" cy="72" r="16" fill="#FBEFE6"/><circle cx="602" cy="78" r="16" fill="#FBEFE6"/><circle cx="613" cy="96" r="17" fill="#FBEFE6"/><circle cx="606" cy="116" r="16" fill="#FBEFE6"/><circle cx="586" cy="122" r="16" fill="#FBEFE6"/><circle cx="564" cy="113" r="17" fill="#FBEFE6"/><circle cx="585" cy="97" r="22" fill="#FBEFE6"/><g fill="none" stroke="#D9772B" stroke-width="2" stroke-linecap="round"><path d="M585 62 C579 76 591 84 585 97 C579 110 591 118 585 132"/><path d="M553 88 C562 82 570 88 568 98"/><path d="M561 116 C566 108 574 108 577 114"/><path d="M617 92 C608 86 600 91 602 101"/><path d="M609 119 C604 111 597 111 594 117"/></g></g>
+<text x="584" y="156" font-size="12" font-weight="700" fill="#141413" text-anchor="middle">le modèle</text>
+</svg>
