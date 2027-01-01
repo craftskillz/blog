@@ -7,6 +7,9 @@ author:
   picture: "/assets/blog/authors/yma_logo.png"
 ogImage:
   url: "/assets/blog/mlx-lm-on-mac/cover.jpg"
+video:
+  url: "https://youtu.be/s7KP2Jyy_t4"
+  thumbnail: "/assets/blog/mlx-lm-on-mac/video.jpg"
 ---
 
 Nous sommes nombreux à avoir passé des années entre le backend, le frontend, les bases de données et les microservices.<br>

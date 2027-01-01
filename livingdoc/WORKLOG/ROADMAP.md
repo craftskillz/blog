@@ -22,6 +22,7 @@ Only the starting point is decided: the series begins with the tokenizer.
 - [x] ~~Attention: how words exchange context~~
 - [x] ~~Quantization: running an LLM on one's own computer~~
 - [ ] Choosing the next word: probabilities and temperature
+- [ ] *Grokking*: how a tiny model learned to add by turning around a circle (announced in the draft "Comment un LLM apprend" under the title "Comment un modèle a réinventé l'horloge", with the author's agreement; source: arXiv 2301.05217)
 - [ ] *Chain of Thought* (already announced at the end of "Un neurone, plusieurs concepts")
 
 ## Existing material for the first articles

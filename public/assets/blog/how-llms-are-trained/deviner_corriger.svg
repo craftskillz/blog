@@ -1,0 +1,40 @@
+<svg width="100%" viewBox="0 0 680 270" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1L9 5L1 9z" fill="#5F5E59"/></marker></defs>
+<rect width="680" height="270" fill="#FFFFFF"/>
+<rect x="190" y="14" width="300" height="40" rx="8" fill="#E6EEF8" stroke="#3B6FB6"/>
+<text x="340" y="40" font-size="16" font-weight="600" fill="#2D5A99" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" xml:space="preserve">Le chat dort ___</text>
+<rect x="14" y="72" width="204" height="162" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="116.0" y="94" font-size="13" font-weight="700" fill="#141413" text-anchor="middle">1. Il devine</text>
+<text x="116.0" y="111" font-size="11" font-weight="400" fill="#5F5E59" text-anchor="middle">le bon mot est mal classé</text>
+<rect x="246" y="72" width="164" height="162" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="328.0" y="94" font-size="13" font-weight="700" fill="#141413" text-anchor="middle">2. On le corrige</text>
+<text x="328.0" y="111" font-size="11" font-weight="400" fill="#5F5E59" text-anchor="middle">trois fois de suite</text>
+<rect x="438" y="72" width="228" height="162" rx="8" fill="#F7F6F2" stroke="#E2E0D8"/>
+<text x="552.0" y="94" font-size="13" font-weight="700" fill="#141413" text-anchor="middle">3. Il devine à nouveau</text>
+<text x="552.0" y="111" font-size="11" font-weight="400" fill="#5F5E59" text-anchor="middle">le bon mot est en tête</text>
+<text x="60" y="147" font-size="13" font-weight="400" fill="#3D3D3A" text-anchor="end">dans</text>
+<rect x="68" y="134" width="9.8" height="18" rx="3" fill="#C9C7BF"/>
+<text x="83.775" y="147" font-size="12" font-weight="400" fill="#5F5E59" text-anchor="start">8,5 %</text>
+<text x="60" y="177" font-size="13" font-weight="400" fill="#3D3D3A" text-anchor="end">en</text>
+<rect x="68" y="164" width="6.2" height="18" rx="3" fill="#C9C7BF"/>
+<text x="80.21" y="177" font-size="12" font-weight="400" fill="#5F5E59" text-anchor="start">5,4 %</text>
+<text x="60" y="207" font-size="13" font-weight="700" fill="#B35F1E" text-anchor="end">sur</text>
+<rect x="68" y="194" width="3.3" height="18" rx="3" fill="#D9772B"/>
+<text x="77.335" y="207" font-size="12" font-weight="700" fill="#B35F1E" text-anchor="start">2,9 %</text>
+<text x="484" y="147" font-size="13" font-weight="700" fill="#B35F1E" text-anchor="end">sur</text>
+<rect x="492" y="134" width="83.9" height="18" rx="3" fill="#D9772B"/>
+<text x="581.95" y="147" font-size="12" font-weight="700" fill="#B35F1E" text-anchor="start">73 %</text>
+<text x="484" y="177" font-size="13" font-weight="400" fill="#3D3D3A" text-anchor="end">dans</text>
+<rect x="492" y="164" width="13.3" height="18" rx="3" fill="#C9C7BF"/>
+<text x="511.34" y="177" font-size="12" font-weight="400" fill="#5F5E59" text-anchor="start">11,6 %</text>
+<text x="484" y="207" font-size="13" font-weight="400" fill="#3D3D3A" text-anchor="end">en</text>
+<rect x="492" y="194" width="2.0" height="18" rx="3" fill="#C9C7BF"/>
+<text x="500" y="207" font-size="12" font-weight="400" fill="#5F5E59" text-anchor="start">0,7 %</text>
+<text x="328" y="144" font-size="12" font-weight="400" fill="#3D3D3A" text-anchor="middle">La vraie suite était</text>
+<text x="328" y="163" font-size="14" font-weight="700" fill="#B35F1E" text-anchor="middle">« sur »</text>
+<g transform="translate(328 192) scale(0.5) translate(-585 -97)"><circle cx="556" cy="92" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="566" cy="74" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="585" cy="72" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="602" cy="78" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="613" cy="96" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="606" cy="116" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="586" cy="122" r="16" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="564" cy="113" r="17" fill="#FBEFE6" stroke="#D9772B" stroke-width="4"/><circle cx="556" cy="92" r="17" fill="#FBEFE6"/><circle cx="566" cy="74" r="16" fill="#FBEFE6"/><circle cx="585" cy="72" r="16" fill="#FBEFE6"/><circle cx="602" cy="78" r="16" fill="#FBEFE6"/><circle cx="613" cy="96" r="17" fill="#FBEFE6"/><circle cx="606" cy="116" r="16" fill="#FBEFE6"/><circle cx="586" cy="122" r="16" fill="#FBEFE6"/><circle cx="564" cy="113" r="17" fill="#FBEFE6"/><circle cx="585" cy="97" r="22" fill="#FBEFE6"/><g fill="none" stroke="#D9772B" stroke-width="2" stroke-linecap="round"><path d="M585 62 C579 76 591 84 585 97 C579 110 591 118 585 132"/><path d="M553 88 C562 82 570 88 568 98"/><path d="M561 116 C566 108 574 108 577 114"/><path d="M617 92 C608 86 600 91 602 101"/><path d="M609 119 C604 111 597 111 594 117"/></g></g>
+<text x="328" y="227" font-size="11" font-weight="400" fill="#5F5E59" text-anchor="middle">ses poids bougent</text>
+<line x1="221" y1="153" x2="242" y2="153" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="413" y1="153" x2="434" y2="153" stroke="#5F5E59" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="340" y="256" font-size="11" font-weight="400" fill="#5F5E59" text-anchor="middle">Probabilités mesurées sur Qwen3-0.6B-Base. Seuls trois mots possibles sont montrés.</text>
+</svg>
